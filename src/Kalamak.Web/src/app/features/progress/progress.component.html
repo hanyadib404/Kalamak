@@ -1,0 +1,319 @@
+<div class="page">
+  <header class="head">
+    <div>
+      <h1>التقييمات والتقارير</h1>
+      <p class="muted">
+        @if (isSpecialist()) { قيّم مهارات الطفل، وحدّد أهدافه وواجباته المنزلية، واكتب تقرير كل جلسة؛ يظهر ما تكتبه لولي الأمر مباشرة. }
+        @else { تقييمات الأخصائيين لمهارات طفلك، وأهدافه، وواجباته المنزلية، وتقارير جلساته. }
+      </p>
+    </div>
+  </header>
+
+  @if (loadingChildren()) {
+    <p class="muted">جارٍ التحميل…</p>
+  } @else if (!children().length) {
+    <div class="empty">
+      <p>{{ isSpecialist() ? 'لا يوجد أطفال في مواعيدك بعد.' : 'لا يوجد أطفال مرتبطون بحسابك بعد.' }}</p>
+    </div>
+  } @else {
+    <!-- Child picker -->
+    <div class="child-picker" role="tablist" aria-label="اختر الطفل">
+      @for (c of children(); track c.id) {
+        <button type="button" role="tab" class="child-chip" [class.on]="c.id === childId()"
+                [attr.aria-selected]="c.id === childId()" (click)="select(c.id)">
+          <span class="initial" aria-hidden="true">{{ c.fullName.charAt(0) }}</span>{{ c.fullName }}
+        </button>
+      }
+    </div>
+
+    @if (child(); as ch) {
+      <div class="toolbar">
+        <div class="tabs" role="tablist">
+          <button type="button" role="tab" [class.on]="tab() === 'evaluations'" [attr.aria-selected]="tab() === 'evaluations'"
+                  (click)="tab.set('evaluations')">التقييمات <span class="n">{{ evaluations().length }}</span></button>
+          <button type="button" role="tab" [class.on]="tab() === 'goals'" [attr.aria-selected]="tab() === 'goals'"
+                  (click)="tab.set('goals')">الأهداف <span class="n">{{ goals().length }}</span></button>
+          <button type="button" role="tab" [class.on]="tab() === 'assignments'" [attr.aria-selected]="tab() === 'assignments'"
+                  (click)="tab.set('assignments')">الواجبات المنزلية
+            <span class="n" [class.alert-n]="!isSpecialist() && assignmentsPending()">{{ assignments().length }}</span></button>
+          <button type="button" role="tab" [class.on]="tab() === 'reports'" [attr.aria-selected]="tab() === 'reports'"
+                  (click)="tab.set('reports')">تقارير الجلسات <span class="n">{{ reports().length }}</span></button>
+        </div>
+        @if (isSpecialist()) {
+          <div class="actions">
+            <button type="button" class="primary" (click)="addForTab()">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14" /></svg>{{ addLabel() }}
+            </button>
+          </div>
+        }
+      </div>
+
+      @if (error()) { <p class="alert" role="alert">{{ error() }}</p> }
+
+      @if (loading()) {
+        <p class="muted">جارٍ تحميل سجلات {{ ch.fullName }}…</p>
+      } @else if (tab() === 'evaluations') {
+        <!-- Evaluations -->
+        @for (ev of evaluationViews(); track ev.id) {
+          <article class="record">
+            <header class="record-head">
+              <div>
+                <h2>تقييم {{ date(ev.createdAt) }}</h2>
+                <span class="by">{{ ev.specialistName || 'الأخصائي' }}</span>
+              </div>
+              @if (ev.average !== null) {
+                <div class="avg" [attr.aria-label]="'المتوسط ' + average(ev.average!) + ' من ٥'">
+                  <b>{{ average(ev.average!) }}</b><small>/ ٥</small><span>{{ averageLabel(ev.average!) }}</span>
+                </div>
+              }
+            </header>
+            <p class="summary">{{ ev.summary }}</p>
+
+            @if (ev.areas.length) {
+              <ul class="areas">
+                @for (a of ev.areas; track a.key) {
+                  <li>
+                    <span class="area-label">{{ a.label }}</span>
+                    <span class="meter" role="img" [attr.aria-label]="a.score + ' من ٥ — ' + scoreLabels[a.score]">
+                      @for (s of stars; track s) { <i [class.on]="s <= a.score"></i> }
+                    </span>
+                    <span class="score-label">{{ scoreLabels[a.score] }}</span>
+                    @if (a.trend === 'up') { <span class="trend up" title="تحسن منذ التقييم السابق">▲</span> }
+                    @else if (a.trend === 'down') { <span class="trend down" title="تراجع منذ التقييم السابق">▼</span> }
+                    @else { <span class="trend"></span> }
+                  </li>
+                }
+              </ul>
+            }
+
+            @if (ev.recommendations) {
+              <div class="reco">
+                <h3>التوصيات</h3>
+                <p>{{ ev.recommendations }}</p>
+              </div>
+            }
+          </article>
+        } @empty {
+          <div class="empty">
+            <p>لا توجد تقييمات لـ {{ ch.fullName }} بعد.</p>
+            @if (isSpecialist()) { <button type="button" class="primary" (click)="openEvaluation()">إضافة أول تقييم</button> }
+          </div>
+        }
+      } @else if (tab() === 'goals') {
+        <!-- Goals -->
+        @if (goals().length) {
+          <div class="progress-summary">
+            <span>تحقق <b>{{ goalsDone() }}</b> من <b>{{ goals().length }}</b> أهداف</span>
+            <span class="bar" role="progressbar" [attr.aria-valuenow]="goalsDone()" aria-valuemin="0" [attr.aria-valuemax]="goals().length">
+              <i [style.width.%]="goalsDone() * 100 / goals().length"></i>
+            </span>
+          </div>
+        }
+        @for (g of sortedGoals(); track g.id) {
+          <article class="record item" [class.done]="g.isCompleted">
+            <span class="status-icon" aria-hidden="true">
+              @if (g.isCompleted) { <svg viewBox="0 0 24 24"><path d="M5 12l5 5 9-10" /></svg> }
+              @else { <svg viewBox="0 0 24 24"><path d="M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18zM12 16a4 4 0 1 0 0-8 4 4 0 0 0 0 8z" /></svg> }
+            </span>
+            <div class="item-body">
+              <h2>{{ g.title }}</h2>
+              @if (g.description) { <p class="summary">{{ g.description }}</p> }
+              <div class="meta">
+                <span class="pill" [class.ok]="g.isCompleted">{{ g.isCompleted ? 'تحقق' : 'قيد العمل' }}</span>
+                @if (g.targetDate) { <span>الموعد المستهدف: {{ day(g.targetDate) }}</span> }
+                <span>{{ g.specialistName || 'الأخصائي' }}</span>
+              </div>
+            </div>
+            @if (isSpecialist()) {
+              <button type="button" class="outline sm" [disabled]="toggling() === g.id" (click)="toggleGoal(g)">
+                {{ g.isCompleted ? 'إعادة فتح' : 'تم تحقيقه' }}
+              </button>
+            }
+          </article>
+        } @empty {
+          <div class="empty">
+            <p>لا توجد أهداف علاجية لـ {{ ch.fullName }} بعد.</p>
+            @if (isSpecialist()) { <button type="button" class="primary" (click)="openGoal()">إضافة أول هدف</button> }
+          </div>
+        }
+      } @else if (tab() === 'assignments') {
+        <!-- Home assignments -->
+        @for (a of sortedAssignments(); track a.id) {
+          <article class="record item" [class.done]="a.isCompleted" [class.overdue]="isOverdue(a)">
+            @if (isSpecialist()) {
+              <span class="status-icon" aria-hidden="true">
+                @if (a.isCompleted) { <svg viewBox="0 0 24 24"><path d="M5 12l5 5 9-10" /></svg> }
+                @else { <svg viewBox="0 0 24 24"><path d="M4 11l8-7 8 7v9H4zM10 20v-5h4v5" /></svg> }
+              </span>
+            } @else {
+              <!-- Parents tick off the assignment once it is done at home. -->
+              <button type="button" class="check" role="checkbox" [attr.aria-checked]="a.isCompleted"
+                      [attr.aria-label]="(a.isCompleted ? 'إلغاء إنجاز: ' : 'تم إنجاز: ') + a.title"
+                      [disabled]="toggling() === a.id" (click)="toggleAssignment(a)">
+                @if (a.isCompleted) { <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12l5 5 9-10" /></svg> }
+              </button>
+            }
+            <div class="item-body">
+              <h2>{{ a.title }}</h2>
+              <p class="summary">{{ a.instructions }}</p>
+              <div class="meta">
+                @if (a.isCompleted) { <span class="pill ok">تم الإنجاز</span> }
+                @else if (isOverdue(a)) { <span class="pill late">متأخر</span> }
+                @else if (isDueToday(a)) { <span class="pill soon">مطلوب اليوم</span> }
+                @else { <span class="pill">لم يُنجز بعد</span> }
+                @if (a.dueDate) { <span>موعد التسليم: {{ day(a.dueDate) }}</span> }
+                <span>{{ a.specialistName || 'الأخصائي' }}</span>
+              </div>
+            </div>
+          </article>
+        } @empty {
+          <div class="empty">
+            <p>لا توجد واجبات منزلية لـ {{ ch.fullName }} بعد.</p>
+            @if (isSpecialist()) { <button type="button" class="primary" (click)="openAssignment()">إضافة أول واجب</button> }
+          </div>
+        }
+      } @else {
+        <!-- Session reports -->
+        @for (r of reports(); track r.id) {
+          <article class="record">
+            <header class="record-head">
+              <div>
+                <h2>{{ reportSession(r) }}</h2>
+                <span class="by">{{ r.specialistName || 'الأخصائي' }} · كُتب {{ date(r.createdAt) }}</span>
+              </div>
+            </header>
+            <p class="summary">{{ r.summary }}</p>
+            @if (r.privateNotes) {
+              <div class="private">
+                <h3>
+                  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 11h12v10H6zM8 11V7a4 4 0 0 1 8 0v4" /></svg>
+                  ملاحظات خاصة — لا تظهر لولي الأمر
+                </h3>
+                <p>{{ r.privateNotes }}</p>
+              </div>
+            }
+          </article>
+        } @empty {
+          <div class="empty">
+            <p>لا توجد تقارير جلسات لـ {{ ch.fullName }} بعد.</p>
+            @if (isSpecialist()) { <button type="button" class="primary" (click)="openReport()">كتابة تقرير</button> }
+          </div>
+        }
+      }
+    }
+  }
+</div>
+
+<!-- ================= Dialogs ================= -->
+@if (dialog(); as key) {
+  <div class="backdrop" (click)="close()">
+    <div class="dialog" role="dialog" aria-modal="true" aria-labelledby="dlg-title" (click)="$event.stopPropagation()">
+      <header class="dialog-head">
+        <h2 id="dlg-title">{{ key === 'evaluation' ? 'تقييم جديد' : key === 'goal' ? 'هدف علاجي جديد' : key === 'assignment' ? 'واجب منزلي جديد' : 'تقرير جلسة' }} — {{ child()?.fullName }}</h2>
+        <button type="button" class="icon-btn" (click)="close()" [disabled]="saving()" aria-label="إغلاق">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" /></svg>
+        </button>
+      </header>
+      @if (dialogError()) { <p class="alert in-dialog" role="alert">{{ dialogError() }}</p> }
+
+      @if (key === 'evaluation') {
+        <form [formGroup]="evaluationForm" (ngSubmit)="saveEvaluation()">
+          <div class="body">
+            <fieldset class="rating">
+              <legend>تقييم المهارات <small>(من ١ إلى ٥ — اترك المهارة بدون تقييم إن لم تُقيَّم)</small></legend>
+              @for (a of areas; track a.key) {
+                <div class="rate-row">
+                  <span class="area-label">{{ a.label }}</span>
+                  <div class="rate" role="radiogroup" [attr.aria-label]="a.label">
+                    @for (s of stars; track s) {
+                      <button type="button" role="radio" class="star" [class.on]="s <= (scores()[a.key] || 0)"
+                              [attr.aria-checked]="scores()[a.key] === s" [attr.aria-label]="s + ' — ' + scoreLabels[s]"
+                              (click)="setScore(a.key, s)">★</button>
+                    }
+                  </div>
+                  <span class="score-label">{{ scoreLabels[scores()[a.key] || 0] || '—' }}</span>
+                </div>
+              }
+            </fieldset>
+            <label>ملخص التقييم <b>*</b>
+              <textarea formControlName="summary" rows="4" maxlength="4000" placeholder="مستوى الطفل الحالي وما لاحظته في التقييم"></textarea>
+            </label>
+            <label>التوصيات
+              <textarea formControlName="recommendations" rows="3" maxlength="4000" placeholder="خطوات مقترحة في الجلسات وفي المنزل"></textarea>
+            </label>
+            <p class="note">سيظهر هذا التقييم لولي الأمر.</p>
+          </div>
+          <footer class="dialog-foot">
+            <button type="button" class="ghost" (click)="close()" [disabled]="saving()">إلغاء</button>
+            <button type="submit" class="primary" [disabled]="evaluationForm.invalid || saving()">{{ saving() ? 'جارٍ الحفظ…' : 'حفظ التقييم' }}</button>
+          </footer>
+        </form>
+      } @else if (key === 'goal') {
+        <form [formGroup]="goalForm" (ngSubmit)="saveGoal()">
+          <div class="body">
+            <label>الهدف <b>*</b>
+              <input formControlName="title" maxlength="300" placeholder="مثال: نطق حرف الراء في بداية الكلمة">
+            </label>
+            <label>التفاصيل
+              <textarea formControlName="description" rows="3" maxlength="4000" placeholder="كيف سيُقاس تحقق الهدف"></textarea>
+            </label>
+            <label>الموعد المستهدف
+              <input type="date" formControlName="targetDate" [min]="today">
+            </label>
+            <p class="note">سيظهر هذا الهدف لولي الأمر.</p>
+          </div>
+          <footer class="dialog-foot">
+            <button type="button" class="ghost" (click)="close()" [disabled]="saving()">إلغاء</button>
+            <button type="submit" class="primary" [disabled]="goalForm.invalid || saving()">{{ saving() ? 'جارٍ الحفظ…' : 'إضافة الهدف' }}</button>
+          </footer>
+        </form>
+      } @else if (key === 'assignment') {
+        <form [formGroup]="assignmentForm" (ngSubmit)="saveAssignment()">
+          <div class="body">
+            <label>عنوان الواجب <b>*</b>
+              <input formControlName="title" maxlength="300" placeholder="مثال: قراءة قصة قصيرة">
+            </label>
+            <label>التعليمات لولي الأمر <b>*</b>
+              <textarea formControlName="instructions" rows="4" maxlength="4000" placeholder="ماذا يفعل ولي الأمر مع الطفل، وكم مرة"></textarea>
+            </label>
+            <label>موعد التسليم
+              <input type="date" formControlName="dueDate" [min]="today">
+            </label>
+            <p class="note">يظهر الواجب لولي الأمر، ويمكنه تعليمه كمُنجز.</p>
+          </div>
+          <footer class="dialog-foot">
+            <button type="button" class="ghost" (click)="close()" [disabled]="saving()">إلغاء</button>
+            <button type="submit" class="primary" [disabled]="assignmentForm.invalid || saving()">{{ saving() ? 'جارٍ الحفظ…' : 'إضافة الواجب' }}</button>
+          </footer>
+        </form>
+      } @else {
+        <form [formGroup]="reportForm" (ngSubmit)="saveReport()">
+          <div class="body">
+            @if (reportableSessions().length) {
+              <label>الجلسة <b>*</b>
+                <select formControlName="appointmentId">
+                  @for (s of reportableSessions(); track s.id) { <option [value]="s.id">{{ sessionLabel(s) }}</option> }
+                </select>
+              </label>
+            } @else {
+              <p class="alert soft">لا توجد جلسات منعقدة بدون تقرير لهذا الطفل. يمكن كتابة التقرير بعد موعد الجلسة.</p>
+            }
+            <label>ما تم في الجلسة <b>*</b>
+              <textarea formControlName="summary" rows="5" maxlength="4000" placeholder="الأنشطة، استجابة الطفل، وما يُنصح به حتى الجلسة القادمة"></textarea>
+            </label>
+            <label>ملاحظات خاصة
+              <textarea formControlName="privateNotes" rows="3" maxlength="4000"></textarea>
+              <small>للأخصائيين فقط — لا تظهر لولي الأمر.</small>
+            </label>
+          </div>
+          <footer class="dialog-foot">
+            <button type="button" class="ghost" (click)="close()" [disabled]="saving()">إلغاء</button>
+            <button type="submit" class="primary" [disabled]="reportForm.invalid || saving()">{{ saving() ? 'جارٍ الحفظ…' : 'حفظ التقرير' }}</button>
+          </footer>
+        </form>
+      }
+    </div>
+  </div>
+}
+
+@if (toast()) { <div class="toast" role="status">{{ toast() }}</div> }

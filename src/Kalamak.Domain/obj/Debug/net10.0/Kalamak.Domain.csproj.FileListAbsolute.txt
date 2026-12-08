@@ -1,0 +1,11 @@
+D:\test projects\tomas\src\Kalamak.Domain\bin\Debug\net10.0\Kalamak.Domain.deps.json
+D:\test projects\tomas\src\Kalamak.Domain\bin\Debug\net10.0\Kalamak.Domain.dll
+D:\test projects\tomas\src\Kalamak.Domain\bin\Debug\net10.0\Kalamak.Domain.pdb
+D:\test projects\tomas\src\Kalamak.Domain\obj\Debug\net10.0\Kalamak.Domain.GeneratedMSBuildEditorConfig.editorconfig
+D:\test projects\tomas\src\Kalamak.Domain\obj\Debug\net10.0\Kalamak.Domain.AssemblyInfoInputs.cache
+D:\test projects\tomas\src\Kalamak.Domain\obj\Debug\net10.0\Kalamak.Domain.AssemblyInfo.cs
+D:\test projects\tomas\src\Kalamak.Domain\obj\Debug\net10.0\Kalamak.Domain.csproj.CoreCompileInputs.cache
+D:\test projects\tomas\src\Kalamak.Domain\obj\Debug\net10.0\Kalamak.Domain.dll
+D:\test projects\tomas\src\Kalamak.Domain\obj\Debug\net10.0\refint\Kalamak.Domain.dll
+D:\test projects\tomas\src\Kalamak.Domain\obj\Debug\net10.0\Kalamak.Domain.pdb
+D:\test projects\tomas\src\Kalamak.Domain\obj\Debug\net10.0\ref\Kalamak.Domain.dll

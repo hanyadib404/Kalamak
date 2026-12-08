@@ -1,0 +1,287 @@
+<div class="page">
+  <header class="page-head">
+    <div>
+      <h1>إدارة مركز الأنبا توماس</h1>
+      @if (centerName()) { <p class="muted">{{ centerName() }}</p> }
+    </div>
+  </header>
+
+  @if (pageError()) { <p class="alert error" role="alert">{{ pageError() }}</p> }
+
+  <div class="cards">
+    @for (a of actions; track a.key) {
+      <article class="card">
+        <div class="card-top">
+          <span class="card-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path [attr.d]="a.icon" /></svg></span>
+          <div class="card-titles">
+            <h2>{{ a.title }}</h2>
+            @if (summary(a.key)) { <span class="count">{{ summary(a.key) }}</span> }
+          </div>
+        </div>
+        <p class="card-desc">{{ a.description }}</p>
+        @if (preview(a.key).length) {
+          <ul class="chips">
+            @for (item of preview(a.key).slice(0, 4); track $index) { <li>{{ item }}</li> }
+            @if (preview(a.key).length > 4) { <li class="more">+{{ preview(a.key).length - 4 }}</li> }
+          </ul>
+        }
+        <button type="button" class="primary card-btn" (click)="open(a.key)">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14" /></svg>
+          {{ a.button }}
+        </button>
+      </article>
+    }
+  </div>
+</div>
+
+<!-- ================= Dialog ================= -->
+@if (dialog(); as key) {
+  <div class="backdrop" (click)="saving() || close()">
+    <div #dialog class="dialog" [class.wide]="key === 'specialist' || key === 'appointment'"
+         role="dialog" aria-modal="true" aria-labelledby="dialog-title" (click)="$event.stopPropagation()">
+      <header class="dialog-head">
+        <h2 id="dialog-title">{{ dialogTitle() }}</h2>
+        <button type="button" class="icon-btn" (click)="close()" [disabled]="saving()" aria-label="إغلاق">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" /></svg>
+        </button>
+      </header>
+
+      @if (dialogError()) { <p class="alert error in-dialog" role="alert">{{ dialogError() }}</p> }
+
+      @switch (key) {
+        <!-- ---------- post ---------- -->
+        @case ('post') {
+          <form [formGroup]="postForm" (ngSubmit)="createPost(postImageInput)">
+            <div class="fields">
+              <label class="wide">نص المنشور <b>*</b><textarea formControlName="text" maxlength="5000" rows="5"></textarea></label>
+              <label>رقم واتساب للتواصل <b>*</b>
+                <input type="tel" dir="ltr" formControlName="whatsappNumber" placeholder="+201234567890">
+                <small>بصيغة دولية، مثل ‎+201234567890.</small>
+              </label>
+              <label>صورة المنشور
+                <input #postImageInput type="file" accept="image/jpeg,image/png,image/webp" (change)="selectPostImage($event)">
+                <small>JPEG أو PNG أو WebP حتى 5 ميجابايت.</small>
+              </label>
+            </div>
+            <footer class="dialog-foot">
+              <button type="button" class="ghost" (click)="close()" [disabled]="saving()">إلغاء</button>
+              <button type="submit" class="primary" [disabled]="postForm.invalid || saving()">{{ saving() ? 'جارٍ النشر…' : 'نشر' }}</button>
+            </footer>
+          </form>
+        }
+
+        <!-- ---------- parent ---------- -->
+        @case ('parent') {
+          @if (createdParent(); as acc) {
+            <div class="credential">
+              <p class="ok-title">تم إنشاء الحساب</p>
+              <div>{{ acc.fullName }} <span dir="ltr">({{ acc.email }})</span></div>
+              <p class="muted small">كلمة المرور المؤقتة (لا علاقة لها برقم الهاتف) — سلّمها لولي الأمر بأمان. لن تظهر مرة أخرى.</p>
+              <div class="secret"><code dir="ltr">{{ acc.temporaryPassword }}</code>
+                <button type="button" class="ghost sm" (click)="copy(acc.temporaryPassword)">{{ copied() ? 'تم النسخ' : 'نسخ' }}</button>
+              </div>
+              <p class="muted small">يمكن لولي الأمر تغييرها بعد تسجيل الدخول.</p>
+            </div>
+            <footer class="dialog-foot">
+              <button type="button" class="ghost" (click)="createdParent.set(null)">إنشاء حساب آخر</button>
+              <button type="button" class="primary" (click)="close()">تم</button>
+            </footer>
+          } @else {
+            <form [formGroup]="parentForm" (ngSubmit)="createParent()">
+              <div class="fields">
+                <label>الاسم الكامل <b>*</b><input formControlName="fullName" autocomplete="name"></label>
+                <label>البريد الإلكتروني <b>*</b><input type="email" dir="ltr" formControlName="email" autocomplete="email"></label>
+                <label class="wide">رقم الهاتف
+                  <input type="tel" dir="ltr" formControlName="phoneNumber" autocomplete="tel">
+                  <small>للتواصل فقط، وليس كلمة المرور.</small>
+                </label>
+              </div>
+              <footer class="dialog-foot">
+                <button type="button" class="ghost" (click)="close()" [disabled]="saving()">إلغاء</button>
+                <button type="submit" class="primary" [disabled]="parentForm.invalid || saving()">{{ saving() ? 'جارٍ الإنشاء…' : 'إنشاء الحساب' }}</button>
+              </footer>
+            </form>
+          }
+        }
+
+        <!-- ---------- child ---------- -->
+        @case ('child') {
+          <form [formGroup]="childForm" (ngSubmit)="createChild()">
+            <div class="fields">
+              <label class="wide">ولي الأمر <b>*</b>
+                <select formControlName="parentId" (change)="loadChildrenForParent()">
+                  <option value="">اختر ولي الأمر</option>
+                  @for (parent of parents(); track parent.userId) {
+                    <option [value]="parent.userId">{{ parent.fullName }} — {{ parent.email }}</option>
+                  }
+                </select>
+              </label>
+              @if (linkedChildren().length) {
+                <div class="wide linked">
+                  <span class="muted small">أطفال مسجلون لهذا الولي:</span>
+                  <ul class="chips">@for (child of linkedChildren(); track child.id) { <li>{{ child.fullName }} · {{ child.dateOfBirth }}</li> }</ul>
+                </div>
+              }
+              <label>اسم الطفل <b>*</b><input formControlName="fullName"></label>
+              <label>تاريخ الميلاد <b>*</b><input type="date" formControlName="dateOfBirth"></label>
+              <label>الجنس
+                <select formControlName="gender">
+                  <option [value]="0">ذكر</option><option [value]="1">أنثى</option><option [value]="2">آخر</option>
+                </select>
+              </label>
+              <label class="check wide"><input type="checkbox" formControlName="consentAccepted"> تم توثيق موافقة ولي الأمر على معالجة بيانات الطفل <b>*</b></label>
+            </div>
+            <footer class="dialog-foot">
+              <button type="button" class="ghost" (click)="close()" [disabled]="saving()">إلغاء</button>
+              <button type="submit" class="primary" [disabled]="childForm.invalid || saving()">{{ saving() ? 'جارٍ الحفظ…' : 'حفظ الطفل' }}</button>
+            </footer>
+          </form>
+        }
+
+        <!-- ---------- specialist ---------- -->
+        @case ('specialist') {
+          @if (createdSpecialist(); as acc) {
+            <div class="credential">
+              <p class="ok-title">تم إنشاء حساب الأخصائي</p>
+              <div>{{ acc.fullName }} <span dir="ltr">({{ acc.email }})</span></div>
+              <p class="muted small">كلمة المرور المؤقتة — سلّمها للأخصائي بأمان. لن تظهر مرة أخرى.</p>
+              <div class="secret"><code dir="ltr">{{ acc.temporaryPassword }}</code>
+                <button type="button" class="ghost sm" (click)="copy(acc.temporaryPassword)">{{ copied() ? 'تم النسخ' : 'نسخ' }}</button>
+              </div>
+            </div>
+            <footer class="dialog-foot">
+              <button type="button" class="ghost" (click)="createdSpecialist.set(null)">إضافة أخصائي آخر</button>
+              <button type="button" class="primary" (click)="close()">تم</button>
+            </footer>
+          } @else {
+            <form [formGroup]="specialistForm" (ngSubmit)="createSpecialist()">
+              <div class="fields">
+                <label>الاسم الكامل <b>*</b><input formControlName="fullName"></label>
+                <label>البريد الإلكتروني <b>*</b><input type="email" dir="ltr" formControlName="email"></label>
+                <label>رقم الهاتف<input type="tel" dir="ltr" formControlName="phoneNumber"></label>
+                <label>المؤهلات <b>*</b><input formControlName="qualifications"></label>
+                <label>سنوات الخبرة<input type="number" min="0" formControlName="experienceYears"></label>
+                <label>التخصصات<input formControlName="specializations"><small>افصل بينها بفاصلة.</small></label>
+                <label>مدة الجلسة بالدقائق <b>*</b><input type="number" min="15" max="240" formControlName="sessionDurationMinutes"></label>
+                <label>سعر الجلسة <b>*</b><input type="number" min="0" step="0.01" formControlName="sessionPrice"></label>
+                <label class="wide">نبذة بالعربية <b>*</b><textarea formControlName="biographyAr" rows="3"></textarea></label>
+                <label class="wide">نبذة بالإنجليزية <b>*</b><textarea dir="ltr" formControlName="biographyEn" rows="3"></textarea></label>
+              </div>
+              <footer class="dialog-foot">
+                <button type="button" class="ghost" (click)="close()" [disabled]="saving()">إلغاء</button>
+                <button type="submit" class="primary" [disabled]="specialistForm.invalid || saving() || !centerId()">{{ saving() ? 'جارٍ الإضافة…' : 'إنشاء حساب وإضافة الأخصائي' }}</button>
+              </footer>
+            </form>
+          }
+        }
+
+        <!-- ---------- service ---------- -->
+        @case ('service') {
+          <form [formGroup]="serviceForm" (ngSubmit)="createService()">
+            <div class="fields">
+              <label>اسم الخدمة بالعربية <b>*</b><input formControlName="nameAr"></label>
+              <label>اسم الخدمة بالإنجليزية <b>*</b><input dir="ltr" formControlName="nameEn"></label>
+              <label>المدة بالدقائق <b>*</b><input type="number" min="15" max="240" formControlName="durationMinutes"></label>
+              <label>السعر <b>*</b><input type="number" min="0" step="0.01" formControlName="price"></label>
+            </div>
+            <footer class="dialog-foot">
+              <button type="button" class="ghost" (click)="close()" [disabled]="saving()">إلغاء</button>
+              <button type="submit" class="primary" [disabled]="serviceForm.invalid || saving() || !centerId()">{{ saving() ? 'جارٍ الإضافة…' : 'إضافة الخدمة' }}</button>
+            </footer>
+          </form>
+        }
+
+        <!-- ---------- schedule ---------- -->
+        @case ('schedule') {
+          <form [formGroup]="scheduleForm" (ngSubmit)="saveSchedule()">
+            <div class="fields">
+              <label>الأخصائي <b>*</b>
+                <select formControlName="specialistId">
+                  <option value="">اختر الأخصائي</option>
+                  @for (s of specialists(); track s.id) { <option [value]="s.id">{{ s.fullName }}</option> }
+                </select>
+              </label>
+              <label>اليوم
+                <select formControlName="dayOfWeek">
+                  @for (d of days; track d.value) { <option [value]="d.value">{{ d.label }}</option> }
+                </select>
+              </label>
+              <label>من الساعة <b>*</b><input type="time" formControlName="startTime"></label>
+              <label>إلى الساعة <b>*</b><input type="time" formControlName="endTime"></label>
+              <label>فاصل بين المواعيد بالدقائق<input type="number" min="0" formControlName="bufferMinutes"></label>
+            </div>
+            <footer class="dialog-foot">
+              <button type="button" class="ghost" (click)="close()" [disabled]="saving()">إلغاء</button>
+              <button type="submit" class="primary" [disabled]="scheduleForm.invalid || saving()">{{ saving() ? 'جارٍ الحفظ…' : 'حفظ جدول العمل' }}</button>
+            </footer>
+          </form>
+        }
+
+        <!-- ---------- appointment ---------- -->
+        @case ('appointment') {
+          <form [formGroup]="appointmentForm" (ngSubmit)="scheduleAppointment()">
+            <div class="fields">
+              <label>ولي الأمر <b>*</b>
+                <select formControlName="parentId" (change)="loadAppointmentChildren()">
+                  <option value="">اختر ولي الأمر</option>
+                  @for (p of parents(); track p.userId) { <option [value]="p.userId">{{ p.fullName }}</option> }
+                </select>
+              </label>
+              <label>الطفل <b>*</b>
+                <select formControlName="childId" (change)="loadSlots()">
+                  <option value="">اختر الطفل</option>
+                  @for (c of appointmentChildren(); track c.id) { <option [value]="c.id">{{ c.fullName }}</option> }
+                </select>
+              </label>
+              <label>الأخصائي <b>*</b>
+                <select formControlName="specialistId" (change)="loadSlots()">
+                  <option value="">اختر الأخصائي</option>
+                  @for (s of specialists(); track s.id) { <option [value]="s.id">{{ s.fullName }}</option> }
+                </select>
+              </label>
+              <label>الخدمة <b>*</b>
+                <select formControlName="serviceId" (change)="loadSlots()">
+                  <option value="">اختر الخدمة</option>
+                  @for (s of services(); track s.id) { <option [value]="s.id">{{ s.nameAr }} ({{ s.durationMinutes }} دقيقة)</option> }
+                </select>
+              </label>
+              <label>التاريخ <b>*</b><input type="date" formControlName="date" (change)="loadSlots()"></label>
+
+              <div class="wide">
+                <span class="field-label">الوقت المتاح <b>*</b></span>
+                @if (slotsLoading()) {
+                  <p class="muted small">جارٍ تحميل الأوقات…</p>
+                } @else if (availableSlots().length) {
+                  <div class="slots" role="radiogroup" aria-label="الوقت المتاح">
+                    @for (slot of availableSlots(); track slot.startAtUtc) {
+                      <button type="button" role="radio" class="slot"
+                              [class.on]="appointmentForm.controls.startAtUtc.value === slot.startAtUtc"
+                              [attr.aria-checked]="appointmentForm.controls.startAtUtc.value === slot.startAtUtc"
+                              (click)="pickSlot(slot)">{{ slotLabel(slot) }}</button>
+                    }
+                  </div>
+                } @else {
+                  <p class="muted small">
+                    {{ appointmentForm.controls.specialistId.value && appointmentForm.controls.serviceId.value && appointmentForm.controls.date.value
+                       ? 'لا توجد أوقات متاحة في هذا اليوم.' : 'اختر الأخصائي والخدمة والتاريخ لعرض الأوقات المتاحة.' }}
+                  </p>
+                }
+              </div>
+            </div>
+            <footer class="dialog-foot">
+              <button type="button" class="ghost" (click)="close()" [disabled]="saving()">إلغاء</button>
+              <button type="submit" class="primary" [disabled]="appointmentForm.invalid || saving()">{{ saving() ? 'جارٍ الحفظ…' : 'حفظ الموعد' }}</button>
+            </footer>
+          </form>
+        }
+      }
+    </div>
+  </div>
+}
+
+@if (toast()) {
+  <div class="toast" role="status">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12l5 5 9-10" /></svg>
+    {{ toast() }}
+  </div>
+}

@@ -1,0 +1,264 @@
+D:\test projects\tomas\tests\Kalamak.UnitTests\bin\Debug\net8.0\testhost.dll
+D:\test projects\tomas\tests\Kalamak.UnitTests\bin\Debug\net8.0\xunit.abstractions.dll
+D:\test projects\tomas\tests\Kalamak.UnitTests\bin\Debug\net8.0\testhost.exe
+D:\test projects\tomas\tests\Kalamak.UnitTests\bin\Debug\net8.0\xunit.runner.visualstudio.testadapter.dll
+D:\test projects\tomas\tests\Kalamak.UnitTests\bin\Debug\net8.0\Kalamak.UnitTests.deps.json
+D:\test projects\tomas\tests\Kalamak.UnitTests\bin\Debug\net8.0\Kalamak.UnitTests.runtimeconfig.json
+D:\test projects\tomas\tests\Kalamak.UnitTests\bin\Debug\net8.0\Kalamak.UnitTests.dll
+D:\test projects\tomas\tests\Kalamak.UnitTests\bin\Debug\net8.0\Kalamak.UnitTests.pdb
+D:\test projects\tomas\tests\Kalamak.UnitTests\bin\Debug\net8.0\Microsoft.VisualStudio.CodeCoverage.Shim.dll
+D:\test projects\tomas\tests\Kalamak.UnitTests\bin\Debug\net8.0\Microsoft.TestPlatform.CoreUtilities.dll
+D:\test projects\tomas\tests\Kalamak.UnitTests\bin\Debug\net8.0\Microsoft.TestPlatform.PlatformAbstractions.dll
+D:\test projects\tomas\tests\Kalamak.UnitTests\bin\Debug\net8.0\Microsoft.VisualStudio.TestPlatform.ObjectModel.dll
+D:\test projects\tomas\tests\Kalamak.UnitTests\bin\Debug\net8.0\Microsoft.TestPlatform.CommunicationUtilities.dll
+D:\test projects\tomas\tests\Kalamak.UnitTests\bin\Debug\net8.0\Microsoft.TestPlatform.CrossPlatEngine.dll
+D:\test projects\tomas\tests\Kalamak.UnitTests\bin\Debug\net8.0\Microsoft.TestPlatform.Utilities.dll
+D:\test projects\tomas\tests\Kalamak.UnitTests\bin\Debug\net8.0\Microsoft.VisualStudio.TestPlatform.Common.dll
+D:\test projects\tomas\tests\Kalamak.UnitTests\bin\Debug\net8.0\Newtonsoft.Json.dll
+D:\test projects\tomas\tests\Kalamak.UnitTests\bin\Debug\net8.0\xunit.assert.dll
+D:\test projects\tomas\tests\Kalamak.UnitTests\bin\Debug\net8.0\xunit.core.dll
+D:\test projects\tomas\tests\Kalamak.UnitTests\bin\Debug\net8.0\xunit.execution.dotnet.dll
+D:\test projects\tomas\tests\Kalamak.UnitTests\bin\Debug\net8.0\cs\Microsoft.TestPlatform.CoreUtilities.resources.dll
+D:\test projects\tomas\tests\Kalamak.UnitTests\bin\Debug\net8.0\cs\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+D:\test projects\tomas\tests\Kalamak.UnitTests\bin\Debug\net8.0\de\Microsoft.TestPlatform.CoreUtilities.resources.dll
+D:\test projects\tomas\tests\Kalamak.UnitTests\bin\Debug\net8.0\de\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+D:\test projects\tomas\tests\Kalamak.UnitTests\bin\Debug\net8.0\es\Microsoft.TestPlatform.CoreUtilities.resources.dll
+D:\test projects\tomas\tests\Kalamak.UnitTests\bin\Debug\net8.0\es\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+D:\test projects\tomas\tests\Kalamak.UnitTests\bin\Debug\net8.0\fr\Microsoft.TestPlatform.CoreUtilities.resources.dll
+D:\test projects\tomas\tests\Kalamak.UnitTests\bin\Debug\net8.0\fr\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+D:\test projects\tomas\tests\Kalamak.UnitTests\bin\Debug\net8.0\it\Microsoft.TestPlatform.CoreUtilities.resources.dll
+D:\test projects\tomas\tests\Kalamak.UnitTests\bin\Debug\net8.0\it\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+D:\test projects\tomas\tests\Kalamak.UnitTests\bin\Debug\net8.0\ja\Microsoft.TestPlatform.CoreUtilities.resources.dll
+D:\test projects\tomas\tests\Kalamak.UnitTests\bin\Debug\net8.0\ja\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+D:\test projects\tomas\tests\Kalamak.UnitTests\bin\Debug\net8.0\ko\Microsoft.TestPlatform.CoreUtilities.resources.dll
+D:\test projects\tomas\tests\Kalamak.UnitTests\bin\Debug\net8.0\ko\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+D:\test projects\tomas\tests\Kalamak.UnitTests\bin\Debug\net8.0\pl\Microsoft.TestPlatform.CoreUtilities.resources.dll
+D:\test projects\tomas\tests\Kalamak.UnitTests\bin\Debug\net8.0\pl\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+D:\test projects\tomas\tests\Kalamak.UnitTests\bin\Debug\net8.0\pt-BR\Microsoft.TestPlatform.CoreUtilities.resources.dll
+D:\test projects\tomas\tests\Kalamak.UnitTests\bin\Debug\net8.0\pt-BR\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+D:\test projects\tomas\tests\Kalamak.UnitTests\bin\Debug\net8.0\ru\Microsoft.TestPlatform.CoreUtilities.resources.dll
+D:\test projects\tomas\tests\Kalamak.UnitTests\bin\Debug\net8.0\ru\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+D:\test projects\tomas\tests\Kalamak.UnitTests\bin\Debug\net8.0\tr\Microsoft.TestPlatform.CoreUtilities.resources.dll
+D:\test projects\tomas\tests\Kalamak.UnitTests\bin\Debug\net8.0\tr\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+D:\test projects\tomas\tests\Kalamak.UnitTests\bin\Debug\net8.0\zh-Hans\Microsoft.TestPlatform.CoreUtilities.resources.dll
+D:\test projects\tomas\tests\Kalamak.UnitTests\bin\Debug\net8.0\zh-Hans\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+D:\test projects\tomas\tests\Kalamak.UnitTests\bin\Debug\net8.0\zh-Hant\Microsoft.TestPlatform.CoreUtilities.resources.dll
+D:\test projects\tomas\tests\Kalamak.UnitTests\bin\Debug\net8.0\zh-Hant\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+D:\test projects\tomas\tests\Kalamak.UnitTests\bin\Debug\net8.0\cs\Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+D:\test projects\tomas\tests\Kalamak.UnitTests\bin\Debug\net8.0\cs\Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+D:\test projects\tomas\tests\Kalamak.UnitTests\bin\Debug\net8.0\cs\Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+D:\test projects\tomas\tests\Kalamak.UnitTests\bin\Debug\net8.0\de\Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+D:\test projects\tomas\tests\Kalamak.UnitTests\bin\Debug\net8.0\de\Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+D:\test projects\tomas\tests\Kalamak.UnitTests\bin\Debug\net8.0\de\Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+D:\test projects\tomas\tests\Kalamak.UnitTests\bin\Debug\net8.0\es\Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+D:\test projects\tomas\tests\Kalamak.UnitTests\bin\Debug\net8.0\es\Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+D:\test projects\tomas\tests\Kalamak.UnitTests\bin\Debug\net8.0\es\Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+D:\test projects\tomas\tests\Kalamak.UnitTests\bin\Debug\net8.0\fr\Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+D:\test projects\tomas\tests\Kalamak.UnitTests\bin\Debug\net8.0\fr\Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+D:\test projects\tomas\tests\Kalamak.UnitTests\bin\Debug\net8.0\fr\Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+D:\test projects\tomas\tests\Kalamak.UnitTests\bin\Debug\net8.0\it\Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+D:\test projects\tomas\tests\Kalamak.UnitTests\bin\Debug\net8.0\it\Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+D:\test projects\tomas\tests\Kalamak.UnitTests\bin\Debug\net8.0\it\Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+D:\test projects\tomas\tests\Kalamak.UnitTests\bin\Debug\net8.0\ja\Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+D:\test projects\tomas\tests\Kalamak.UnitTests\bin\Debug\net8.0\ja\Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+D:\test projects\tomas\tests\Kalamak.UnitTests\bin\Debug\net8.0\ja\Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+D:\test projects\tomas\tests\Kalamak.UnitTests\bin\Debug\net8.0\ko\Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+D:\test projects\tomas\tests\Kalamak.UnitTests\bin\Debug\net8.0\ko\Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+D:\test projects\tomas\tests\Kalamak.UnitTests\bin\Debug\net8.0\ko\Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+D:\test projects\tomas\tests\Kalamak.UnitTests\bin\Debug\net8.0\pl\Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+D:\test projects\tomas\tests\Kalamak.UnitTests\bin\Debug\net8.0\pl\Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+D:\test projects\tomas\tests\Kalamak.UnitTests\bin\Debug\net8.0\pl\Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+D:\test projects\tomas\tests\Kalamak.UnitTests\bin\Debug\net8.0\pt-BR\Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+D:\test projects\tomas\tests\Kalamak.UnitTests\bin\Debug\net8.0\pt-BR\Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+D:\test projects\tomas\tests\Kalamak.UnitTests\bin\Debug\net8.0\pt-BR\Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+D:\test projects\tomas\tests\Kalamak.UnitTests\bin\Debug\net8.0\ru\Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+D:\test projects\tomas\tests\Kalamak.UnitTests\bin\Debug\net8.0\ru\Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+D:\test projects\tomas\tests\Kalamak.UnitTests\bin\Debug\net8.0\ru\Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+D:\test projects\tomas\tests\Kalamak.UnitTests\bin\Debug\net8.0\tr\Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+D:\test projects\tomas\tests\Kalamak.UnitTests\bin\Debug\net8.0\tr\Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+D:\test projects\tomas\tests\Kalamak.UnitTests\bin\Debug\net8.0\tr\Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+D:\test projects\tomas\tests\Kalamak.UnitTests\bin\Debug\net8.0\zh-Hans\Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+D:\test projects\tomas\tests\Kalamak.UnitTests\bin\Debug\net8.0\zh-Hans\Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+D:\test projects\tomas\tests\Kalamak.UnitTests\bin\Debug\net8.0\zh-Hans\Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+D:\test projects\tomas\tests\Kalamak.UnitTests\bin\Debug\net8.0\zh-Hant\Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+D:\test projects\tomas\tests\Kalamak.UnitTests\bin\Debug\net8.0\zh-Hant\Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+D:\test projects\tomas\tests\Kalamak.UnitTests\bin\Debug\net8.0\zh-Hant\Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+D:\test projects\tomas\tests\Kalamak.UnitTests\obj\Debug\net8.0\Kalamak.UnitTests.csproj.AssemblyReference.cache
+D:\test projects\tomas\tests\Kalamak.UnitTests\obj\Debug\net8.0\Kalamak.UnitTests.GeneratedMSBuildEditorConfig.editorconfig
+D:\test projects\tomas\tests\Kalamak.UnitTests\obj\Debug\net8.0\Kalamak.UnitTests.AssemblyInfoInputs.cache
+D:\test projects\tomas\tests\Kalamak.UnitTests\obj\Debug\net8.0\Kalamak.UnitTests.AssemblyInfo.cs
+D:\test projects\tomas\tests\Kalamak.UnitTests\obj\Debug\net8.0\Kalamak.UnitTests.csproj.CoreCompileInputs.cache
+D:\test projects\tomas\tests\Kalamak.UnitTests\obj\Debug\net8.0\Kalamak..F96EE399.Up2Date
+D:\test projects\tomas\tests\Kalamak.UnitTests\obj\Debug\net8.0\Kalamak.UnitTests.dll
+D:\test projects\tomas\tests\Kalamak.UnitTests\obj\Debug\net8.0\refint\Kalamak.UnitTests.dll
+D:\test projects\tomas\tests\Kalamak.UnitTests\obj\Debug\net8.0\Kalamak.UnitTests.pdb
+D:\test projects\tomas\tests\Kalamak.UnitTests\obj\Debug\net8.0\Kalamak.UnitTests.genruntimeconfig.cache
+D:\test projects\tomas\tests\Kalamak.UnitTests\obj\Debug\net8.0\ref\Kalamak.UnitTests.dll
+D:\test projects\tomas\tests\Kalamak.UnitTests\bin\Debug\net8.0\.msCoverageSourceRootsMapping_Kalamak.UnitTests
+D:\test projects\tomas\tests\Kalamak.UnitTests\bin\Debug\net8.0\CoverletSourceRootsMapping_Kalamak.UnitTests
+D:\test projects\tomas\tests\Kalamak.UnitTests\bin\Debug\net8.0\Kalamak.Domain.dll
+D:\test projects\tomas\tests\Kalamak.UnitTests\bin\Debug\net8.0\Kalamak.Domain.pdb
+D:\test projects\tomas\tests\Kalamak.UnitTests\bin\Debug\net8.0\Microsoft.AspNetCore.Cryptography.Internal.dll
+D:\test projects\tomas\tests\Kalamak.UnitTests\bin\Debug\net8.0\Microsoft.AspNetCore.Cryptography.KeyDerivation.dll
+D:\test projects\tomas\tests\Kalamak.UnitTests\bin\Debug\net8.0\Microsoft.AspNetCore.Identity.EntityFrameworkCore.dll
+D:\test projects\tomas\tests\Kalamak.UnitTests\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.dll
+D:\test projects\tomas\tests\Kalamak.UnitTests\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+D:\test projects\tomas\tests\Kalamak.UnitTests\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Relational.dll
+D:\test projects\tomas\tests\Kalamak.UnitTests\bin\Debug\net8.0\Microsoft.Extensions.Caching.Abstractions.dll
+D:\test projects\tomas\tests\Kalamak.UnitTests\bin\Debug\net8.0\Microsoft.Extensions.Caching.Memory.dll
+D:\test projects\tomas\tests\Kalamak.UnitTests\bin\Debug\net8.0\Microsoft.Extensions.Configuration.Abstractions.dll
+D:\test projects\tomas\tests\Kalamak.UnitTests\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.dll
+D:\test projects\tomas\tests\Kalamak.UnitTests\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+D:\test projects\tomas\tests\Kalamak.UnitTests\bin\Debug\net8.0\Microsoft.Extensions.Identity.Core.dll
+D:\test projects\tomas\tests\Kalamak.UnitTests\bin\Debug\net8.0\Microsoft.Extensions.Identity.Stores.dll
+D:\test projects\tomas\tests\Kalamak.UnitTests\bin\Debug\net8.0\Microsoft.Extensions.Logging.dll
+D:\test projects\tomas\tests\Kalamak.UnitTests\bin\Debug\net8.0\Microsoft.Extensions.Logging.Abstractions.dll
+D:\test projects\tomas\tests\Kalamak.UnitTests\bin\Debug\net8.0\Microsoft.Extensions.Options.dll
+D:\test projects\tomas\tests\Kalamak.UnitTests\bin\Debug\net8.0\Microsoft.Extensions.Primitives.dll
+D:\temp\KalamakSingleCenter\bin\Debug\net8.0\.msCoverageSourceRootsMapping_Kalamak.UnitTests
+D:\temp\KalamakSingleCenter\bin\Debug\net8.0\CoverletSourceRootsMapping_Kalamak.UnitTests
+D:\temp\KalamakSingleCenter\bin\Debug\net8.0\testhost.exe
+D:\temp\KalamakSingleCenter\bin\Debug\net8.0\testhost.dll
+D:\temp\KalamakSingleCenter\bin\Debug\net8.0\xunit.abstractions.dll
+D:\temp\KalamakSingleCenter\bin\Debug\net8.0\xunit.runner.visualstudio.testadapter.dll
+D:\temp\KalamakSingleCenter\bin\Debug\net8.0\Kalamak.UnitTests.deps.json
+D:\temp\KalamakSingleCenter\bin\Debug\net8.0\Kalamak.UnitTests.runtimeconfig.json
+D:\temp\KalamakSingleCenter\bin\Debug\net8.0\Kalamak.UnitTests.dll
+D:\temp\KalamakSingleCenter\bin\Debug\net8.0\Kalamak.UnitTests.pdb
+D:\temp\KalamakFinal\bin\Debug\net8.0\.msCoverageSourceRootsMapping_Kalamak.UnitTests
+D:\temp\KalamakFinal\bin\Debug\net8.0\CoverletSourceRootsMapping_Kalamak.UnitTests
+D:\temp\KalamakFinal\bin\Debug\net8.0\testhost.exe
+D:\temp\KalamakFinal\bin\Debug\net8.0\testhost.dll
+D:\temp\KalamakFinal\bin\Debug\net8.0\xunit.abstractions.dll
+D:\temp\KalamakFinal\bin\Debug\net8.0\xunit.runner.visualstudio.testadapter.dll
+D:\temp\KalamakFinal\bin\Debug\net8.0\Kalamak.UnitTests.deps.json
+D:\temp\KalamakFinal\bin\Debug\net8.0\Kalamak.UnitTests.runtimeconfig.json
+D:\temp\KalamakFinal\bin\Debug\net8.0\Kalamak.UnitTests.dll
+D:\temp\KalamakFinal\bin\Debug\net8.0\Kalamak.UnitTests.pdb
+D:\temp\KalamakFinal2\bin\Debug\net8.0\.msCoverageSourceRootsMapping_Kalamak.UnitTests
+D:\temp\KalamakFinal2\bin\Debug\net8.0\CoverletSourceRootsMapping_Kalamak.UnitTests
+D:\temp\KalamakFinal2\bin\Debug\net8.0\testhost.exe
+D:\temp\KalamakFinal2\bin\Debug\net8.0\testhost.dll
+D:\temp\KalamakFinal2\bin\Debug\net8.0\xunit.abstractions.dll
+D:\temp\KalamakFinal2\bin\Debug\net8.0\xunit.runner.visualstudio.testadapter.dll
+D:\temp\KalamakFinal2\bin\Debug\net8.0\Kalamak.UnitTests.deps.json
+D:\temp\KalamakFinal2\bin\Debug\net8.0\Kalamak.UnitTests.runtimeconfig.json
+D:\temp\KalamakFinal2\bin\Debug\net8.0\Kalamak.UnitTests.dll
+D:\temp\KalamakFinal2\bin\Debug\net8.0\Kalamak.UnitTests.pdb
+D:\test projects\tomas\tomas\tests\Kalamak.UnitTests\bin\Debug\net8.0\.msCoverageSourceRootsMapping_Kalamak.UnitTests
+D:\test projects\tomas\tomas\tests\Kalamak.UnitTests\bin\Debug\net8.0\CoverletSourceRootsMapping_Kalamak.UnitTests
+D:\test projects\tomas\tomas\tests\Kalamak.UnitTests\bin\Debug\net8.0\testhost.dll
+D:\test projects\tomas\tomas\tests\Kalamak.UnitTests\bin\Debug\net8.0\xunit.abstractions.dll
+D:\test projects\tomas\tomas\tests\Kalamak.UnitTests\bin\Debug\net8.0\testhost.exe
+D:\test projects\tomas\tomas\tests\Kalamak.UnitTests\bin\Debug\net8.0\xunit.runner.visualstudio.testadapter.dll
+D:\test projects\tomas\tomas\tests\Kalamak.UnitTests\bin\Debug\net8.0\Kalamak.UnitTests.deps.json
+D:\test projects\tomas\tomas\tests\Kalamak.UnitTests\bin\Debug\net8.0\Kalamak.UnitTests.runtimeconfig.json
+D:\test projects\tomas\tomas\tests\Kalamak.UnitTests\bin\Debug\net8.0\Kalamak.UnitTests.dll
+D:\test projects\tomas\tomas\tests\Kalamak.UnitTests\bin\Debug\net8.0\Kalamak.UnitTests.pdb
+D:\test projects\tomas\tomas\tests\Kalamak.UnitTests\bin\Debug\net8.0\Microsoft.AspNetCore.Cryptography.Internal.dll
+D:\test projects\tomas\tomas\tests\Kalamak.UnitTests\bin\Debug\net8.0\Microsoft.AspNetCore.Cryptography.KeyDerivation.dll
+D:\test projects\tomas\tomas\tests\Kalamak.UnitTests\bin\Debug\net8.0\Microsoft.AspNetCore.Identity.EntityFrameworkCore.dll
+D:\test projects\tomas\tomas\tests\Kalamak.UnitTests\bin\Debug\net8.0\Microsoft.VisualStudio.CodeCoverage.Shim.dll
+D:\test projects\tomas\tomas\tests\Kalamak.UnitTests\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.dll
+D:\test projects\tomas\tomas\tests\Kalamak.UnitTests\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+D:\test projects\tomas\tomas\tests\Kalamak.UnitTests\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Relational.dll
+D:\test projects\tomas\tomas\tests\Kalamak.UnitTests\bin\Debug\net8.0\Microsoft.Extensions.Caching.Abstractions.dll
+D:\test projects\tomas\tomas\tests\Kalamak.UnitTests\bin\Debug\net8.0\Microsoft.Extensions.Caching.Memory.dll
+D:\test projects\tomas\tomas\tests\Kalamak.UnitTests\bin\Debug\net8.0\Microsoft.Extensions.Configuration.Abstractions.dll
+D:\test projects\tomas\tomas\tests\Kalamak.UnitTests\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.dll
+D:\test projects\tomas\tomas\tests\Kalamak.UnitTests\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+D:\test projects\tomas\tomas\tests\Kalamak.UnitTests\bin\Debug\net8.0\Microsoft.Extensions.Identity.Core.dll
+D:\test projects\tomas\tomas\tests\Kalamak.UnitTests\bin\Debug\net8.0\Microsoft.Extensions.Identity.Stores.dll
+D:\test projects\tomas\tomas\tests\Kalamak.UnitTests\bin\Debug\net8.0\Microsoft.Extensions.Logging.dll
+D:\test projects\tomas\tomas\tests\Kalamak.UnitTests\bin\Debug\net8.0\Microsoft.Extensions.Logging.Abstractions.dll
+D:\test projects\tomas\tomas\tests\Kalamak.UnitTests\bin\Debug\net8.0\Microsoft.Extensions.Options.dll
+D:\test projects\tomas\tomas\tests\Kalamak.UnitTests\bin\Debug\net8.0\Microsoft.Extensions.Primitives.dll
+D:\test projects\tomas\tomas\tests\Kalamak.UnitTests\bin\Debug\net8.0\Microsoft.TestPlatform.CoreUtilities.dll
+D:\test projects\tomas\tomas\tests\Kalamak.UnitTests\bin\Debug\net8.0\Microsoft.TestPlatform.PlatformAbstractions.dll
+D:\test projects\tomas\tomas\tests\Kalamak.UnitTests\bin\Debug\net8.0\Microsoft.VisualStudio.TestPlatform.ObjectModel.dll
+D:\test projects\tomas\tomas\tests\Kalamak.UnitTests\bin\Debug\net8.0\Microsoft.TestPlatform.CommunicationUtilities.dll
+D:\test projects\tomas\tomas\tests\Kalamak.UnitTests\bin\Debug\net8.0\Microsoft.TestPlatform.CrossPlatEngine.dll
+D:\test projects\tomas\tomas\tests\Kalamak.UnitTests\bin\Debug\net8.0\Microsoft.TestPlatform.Utilities.dll
+D:\test projects\tomas\tomas\tests\Kalamak.UnitTests\bin\Debug\net8.0\Microsoft.VisualStudio.TestPlatform.Common.dll
+D:\test projects\tomas\tomas\tests\Kalamak.UnitTests\bin\Debug\net8.0\Newtonsoft.Json.dll
+D:\test projects\tomas\tomas\tests\Kalamak.UnitTests\bin\Debug\net8.0\xunit.assert.dll
+D:\test projects\tomas\tomas\tests\Kalamak.UnitTests\bin\Debug\net8.0\xunit.core.dll
+D:\test projects\tomas\tomas\tests\Kalamak.UnitTests\bin\Debug\net8.0\xunit.execution.dotnet.dll
+D:\test projects\tomas\tomas\tests\Kalamak.UnitTests\bin\Debug\net8.0\cs\Microsoft.TestPlatform.CoreUtilities.resources.dll
+D:\test projects\tomas\tomas\tests\Kalamak.UnitTests\bin\Debug\net8.0\cs\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+D:\test projects\tomas\tomas\tests\Kalamak.UnitTests\bin\Debug\net8.0\de\Microsoft.TestPlatform.CoreUtilities.resources.dll
+D:\test projects\tomas\tomas\tests\Kalamak.UnitTests\bin\Debug\net8.0\de\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+D:\test projects\tomas\tomas\tests\Kalamak.UnitTests\bin\Debug\net8.0\es\Microsoft.TestPlatform.CoreUtilities.resources.dll
+D:\test projects\tomas\tomas\tests\Kalamak.UnitTests\bin\Debug\net8.0\es\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+D:\test projects\tomas\tomas\tests\Kalamak.UnitTests\bin\Debug\net8.0\fr\Microsoft.TestPlatform.CoreUtilities.resources.dll
+D:\test projects\tomas\tomas\tests\Kalamak.UnitTests\bin\Debug\net8.0\fr\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+D:\test projects\tomas\tomas\tests\Kalamak.UnitTests\bin\Debug\net8.0\it\Microsoft.TestPlatform.CoreUtilities.resources.dll
+D:\test projects\tomas\tomas\tests\Kalamak.UnitTests\bin\Debug\net8.0\it\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+D:\test projects\tomas\tomas\tests\Kalamak.UnitTests\bin\Debug\net8.0\ja\Microsoft.TestPlatform.CoreUtilities.resources.dll
+D:\test projects\tomas\tomas\tests\Kalamak.UnitTests\bin\Debug\net8.0\ja\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+D:\test projects\tomas\tomas\tests\Kalamak.UnitTests\bin\Debug\net8.0\ko\Microsoft.TestPlatform.CoreUtilities.resources.dll
+D:\test projects\tomas\tomas\tests\Kalamak.UnitTests\bin\Debug\net8.0\ko\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+D:\test projects\tomas\tomas\tests\Kalamak.UnitTests\bin\Debug\net8.0\pl\Microsoft.TestPlatform.CoreUtilities.resources.dll
+D:\test projects\tomas\tomas\tests\Kalamak.UnitTests\bin\Debug\net8.0\pl\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+D:\test projects\tomas\tomas\tests\Kalamak.UnitTests\bin\Debug\net8.0\pt-BR\Microsoft.TestPlatform.CoreUtilities.resources.dll
+D:\test projects\tomas\tomas\tests\Kalamak.UnitTests\bin\Debug\net8.0\pt-BR\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+D:\test projects\tomas\tomas\tests\Kalamak.UnitTests\bin\Debug\net8.0\ru\Microsoft.TestPlatform.CoreUtilities.resources.dll
+D:\test projects\tomas\tomas\tests\Kalamak.UnitTests\bin\Debug\net8.0\ru\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+D:\test projects\tomas\tomas\tests\Kalamak.UnitTests\bin\Debug\net8.0\tr\Microsoft.TestPlatform.CoreUtilities.resources.dll
+D:\test projects\tomas\tomas\tests\Kalamak.UnitTests\bin\Debug\net8.0\tr\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+D:\test projects\tomas\tomas\tests\Kalamak.UnitTests\bin\Debug\net8.0\zh-Hans\Microsoft.TestPlatform.CoreUtilities.resources.dll
+D:\test projects\tomas\tomas\tests\Kalamak.UnitTests\bin\Debug\net8.0\zh-Hans\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+D:\test projects\tomas\tomas\tests\Kalamak.UnitTests\bin\Debug\net8.0\zh-Hant\Microsoft.TestPlatform.CoreUtilities.resources.dll
+D:\test projects\tomas\tomas\tests\Kalamak.UnitTests\bin\Debug\net8.0\zh-Hant\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+D:\test projects\tomas\tomas\tests\Kalamak.UnitTests\bin\Debug\net8.0\cs\Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+D:\test projects\tomas\tomas\tests\Kalamak.UnitTests\bin\Debug\net8.0\cs\Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+D:\test projects\tomas\tomas\tests\Kalamak.UnitTests\bin\Debug\net8.0\cs\Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+D:\test projects\tomas\tomas\tests\Kalamak.UnitTests\bin\Debug\net8.0\de\Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+D:\test projects\tomas\tomas\tests\Kalamak.UnitTests\bin\Debug\net8.0\de\Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+D:\test projects\tomas\tomas\tests\Kalamak.UnitTests\bin\Debug\net8.0\de\Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+D:\test projects\tomas\tomas\tests\Kalamak.UnitTests\bin\Debug\net8.0\es\Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+D:\test projects\tomas\tomas\tests\Kalamak.UnitTests\bin\Debug\net8.0\es\Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+D:\test projects\tomas\tomas\tests\Kalamak.UnitTests\bin\Debug\net8.0\es\Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+D:\test projects\tomas\tomas\tests\Kalamak.UnitTests\bin\Debug\net8.0\fr\Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+D:\test projects\tomas\tomas\tests\Kalamak.UnitTests\bin\Debug\net8.0\fr\Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+D:\test projects\tomas\tomas\tests\Kalamak.UnitTests\bin\Debug\net8.0\fr\Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+D:\test projects\tomas\tomas\tests\Kalamak.UnitTests\bin\Debug\net8.0\it\Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+D:\test projects\tomas\tomas\tests\Kalamak.UnitTests\bin\Debug\net8.0\it\Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+D:\test projects\tomas\tomas\tests\Kalamak.UnitTests\bin\Debug\net8.0\it\Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+D:\test projects\tomas\tomas\tests\Kalamak.UnitTests\bin\Debug\net8.0\ja\Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+D:\test projects\tomas\tomas\tests\Kalamak.UnitTests\bin\Debug\net8.0\ja\Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+D:\test projects\tomas\tomas\tests\Kalamak.UnitTests\bin\Debug\net8.0\ja\Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+D:\test projects\tomas\tomas\tests\Kalamak.UnitTests\bin\Debug\net8.0\ko\Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+D:\test projects\tomas\tomas\tests\Kalamak.UnitTests\bin\Debug\net8.0\ko\Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+D:\test projects\tomas\tomas\tests\Kalamak.UnitTests\bin\Debug\net8.0\ko\Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+D:\test projects\tomas\tomas\tests\Kalamak.UnitTests\bin\Debug\net8.0\pl\Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+D:\test projects\tomas\tomas\tests\Kalamak.UnitTests\bin\Debug\net8.0\pl\Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+D:\test projects\tomas\tomas\tests\Kalamak.UnitTests\bin\Debug\net8.0\pl\Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+D:\test projects\tomas\tomas\tests\Kalamak.UnitTests\bin\Debug\net8.0\pt-BR\Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+D:\test projects\tomas\tomas\tests\Kalamak.UnitTests\bin\Debug\net8.0\pt-BR\Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+D:\test projects\tomas\tomas\tests\Kalamak.UnitTests\bin\Debug\net8.0\pt-BR\Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+D:\test projects\tomas\tomas\tests\Kalamak.UnitTests\bin\Debug\net8.0\ru\Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+D:\test projects\tomas\tomas\tests\Kalamak.UnitTests\bin\Debug\net8.0\ru\Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+D:\test projects\tomas\tomas\tests\Kalamak.UnitTests\bin\Debug\net8.0\ru\Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+D:\test projects\tomas\tomas\tests\Kalamak.UnitTests\bin\Debug\net8.0\tr\Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+D:\test projects\tomas\tomas\tests\Kalamak.UnitTests\bin\Debug\net8.0\tr\Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+D:\test projects\tomas\tomas\tests\Kalamak.UnitTests\bin\Debug\net8.0\tr\Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+D:\test projects\tomas\tomas\tests\Kalamak.UnitTests\bin\Debug\net8.0\zh-Hans\Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+D:\test projects\tomas\tomas\tests\Kalamak.UnitTests\bin\Debug\net8.0\zh-Hans\Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+D:\test projects\tomas\tomas\tests\Kalamak.UnitTests\bin\Debug\net8.0\zh-Hans\Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+D:\test projects\tomas\tomas\tests\Kalamak.UnitTests\bin\Debug\net8.0\zh-Hant\Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+D:\test projects\tomas\tomas\tests\Kalamak.UnitTests\bin\Debug\net8.0\zh-Hant\Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+D:\test projects\tomas\tomas\tests\Kalamak.UnitTests\bin\Debug\net8.0\zh-Hant\Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+D:\test projects\tomas\tomas\tests\Kalamak.UnitTests\bin\Debug\net8.0\Kalamak.Domain.dll
+D:\test projects\tomas\tomas\tests\Kalamak.UnitTests\bin\Debug\net8.0\Kalamak.Domain.pdb
+D:\test projects\tomas\tomas\tests\Kalamak.UnitTests\obj\Debug\net8.0\Kalamak.UnitTests.csproj.AssemblyReference.cache
+D:\test projects\tomas\tomas\tests\Kalamak.UnitTests\obj\Debug\net8.0\Kalamak.UnitTests.GeneratedMSBuildEditorConfig.editorconfig
+D:\test projects\tomas\tomas\tests\Kalamak.UnitTests\obj\Debug\net8.0\Kalamak.UnitTests.AssemblyInfoInputs.cache
+D:\test projects\tomas\tomas\tests\Kalamak.UnitTests\obj\Debug\net8.0\Kalamak.UnitTests.AssemblyInfo.cs
+D:\test projects\tomas\tomas\tests\Kalamak.UnitTests\obj\Debug\net8.0\Kalamak.UnitTests.csproj.CoreCompileInputs.cache
+D:\test projects\tomas\tomas\tests\Kalamak.UnitTests\obj\Debug\net8.0\Kalamak..F96EE399.Up2Date
+D:\test projects\tomas\tomas\tests\Kalamak.UnitTests\obj\Debug\net8.0\Kalamak.UnitTests.dll
+D:\test projects\tomas\tomas\tests\Kalamak.UnitTests\obj\Debug\net8.0\refint\Kalamak.UnitTests.dll
+D:\test projects\tomas\tomas\tests\Kalamak.UnitTests\obj\Debug\net8.0\Kalamak.UnitTests.pdb
+D:\test projects\tomas\tomas\tests\Kalamak.UnitTests\obj\Debug\net8.0\Kalamak.UnitTests.genruntimeconfig.cache
+D:\test projects\tomas\tomas\tests\Kalamak.UnitTests\obj\Debug\net8.0\ref\Kalamak.UnitTests.dll

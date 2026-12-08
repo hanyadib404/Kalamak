@@ -1,0 +1,125 @@
+@baseUrl = https://localhost:7099/api/v1
+@token = replace-with-center-admin-access-token
+@centerId = replace-with-center-id
+@parentId = replace-with-parent-user-id
+@childId = replace-with-child-id
+@specialistId = replace-with-specialist-id
+@serviceId = replace-with-service-id
+
+### List parent accounts
+GET {{baseUrl}}/center-admin/parents
+Authorization: Bearer {{token}}
+
+### Create a parent account (save the returned temporary password securely)
+POST {{baseUrl}}/center-admin/parents
+Authorization: Bearer {{token}}
+Content-Type: application/json
+
+{
+  "fullName": "Parent Name",
+  "email": "parent@example.test",
+  "phoneNumber": null,
+  "preferredLanguage": "ar"
+}
+
+### List a parent's children
+GET {{baseUrl}}/center-admin/parents/{{parentId}}/children
+Authorization: Bearer {{token}}
+
+### Add a child for a parent after consent is recorded
+POST {{baseUrl}}/center-admin/parents/{{parentId}}/children
+Authorization: Bearer {{token}}
+Content-Type: application/json
+
+{
+  "fullName": "Child Name",
+  "dateOfBirth": "2020-01-15",
+  "gender": 0,
+  "consentAccepted": true,
+  "preferredLanguage": "ar"
+}
+
+### Create a specialist account and center profile
+POST {{baseUrl}}/center-admin/{{centerId}}/specialists
+Authorization: Bearer {{token}}
+Content-Type: application/json
+
+{
+  "fullName": "Specialist Name",
+  "email": "specialist@example.test",
+  "phoneNumber": null,
+  "qualifications": "Speech therapy",
+  "experienceYears": 5,
+  "biographyAr": "نبذة عن الأخصائي",
+  "biographyEn": "Specialist biography",
+  "specializations": ["Speech therapy"],
+  "sessionDurationMinutes": 45,
+  "sessionPrice": 0
+}
+
+### Add a center service
+POST {{baseUrl}}/center-admin/{{centerId}}/services
+Authorization: Bearer {{token}}
+Content-Type: application/json
+
+{
+  "nameAr": "جلسة تخاطب",
+  "nameEn": "Speech therapy",
+  "durationMinutes": 45,
+  "price": 0
+}
+
+### Set a specialist's weekly availability (Sunday)
+PUT {{baseUrl}}/center-admin/schedules/{{specialistId}}
+Authorization: Bearer {{token}}
+Content-Type: application/json
+
+{
+  "dayOfWeek": 0,
+  "startTime": "09:00:00",
+  "endTime": "17:00:00",
+  "bufferMinutes": 10
+}
+
+### List available appointment slots
+POST {{baseUrl}}/appointments/available-slots
+Authorization: Bearer {{token}}
+Content-Type: application/json
+
+{
+  "specialistId": "{{specialistId}}",
+  "serviceId": "{{serviceId}}",
+  "date": "2030-01-06"
+}
+
+### Schedule an appointment for a parent
+POST {{baseUrl}}/center-admin/appointments
+Authorization: Bearer {{token}}
+Content-Type: application/json
+
+{
+  "parentId": "{{parentId}}",
+  "appointment": {
+    "specialistId": "{{specialistId}}",
+    "serviceId": "{{serviceId}}",
+    "childId": "{{childId}}",
+    "roomId": null,
+    "startAtUtc": "2030-01-06T09:00:00Z",
+    "idempotencyKey": null,
+    "parentNotes": null
+  }
+}
+
+### View appointments as the signed-in parent or assigned specialist
+GET {{baseUrl}}/appointments/my?page=1&pageSize=20
+Authorization: Bearer {{token}}
+
+### Change the signed-in account password
+POST {{baseUrl}}/auth/change-password
+Authorization: Bearer {{token}}
+Content-Type: application/json
+
+{
+  "currentPassword": "current-password",
+  "newPassword": "New-Strong-Password-42!"
+}

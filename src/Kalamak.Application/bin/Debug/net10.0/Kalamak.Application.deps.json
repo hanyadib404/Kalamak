@@ -1,0 +1,53 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "Kalamak.Application/1.0.0": {
+        "dependencies": {
+          "Kalamak.Contracts": "1.0.0",
+          "Kalamak.Domain": "1.0.0"
+        },
+        "runtime": {
+          "Kalamak.Application.dll": {}
+        }
+      },
+      "Kalamak.Contracts/1.0.0": {
+        "runtime": {
+          "Kalamak.Contracts.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      },
+      "Kalamak.Domain/1.0.0": {
+        "runtime": {
+          "Kalamak.Domain.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Kalamak.Application/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Kalamak.Contracts/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Kalamak.Domain/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

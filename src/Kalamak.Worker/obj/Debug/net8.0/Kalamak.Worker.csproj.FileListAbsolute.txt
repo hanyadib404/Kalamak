@@ -1,0 +1,268 @@
+D:\test projects\tomas\src\Kalamak.Worker\bin\Debug\net8.0\appsettings.Development.json
+D:\test projects\tomas\src\Kalamak.Worker\bin\Debug\net8.0\appsettings.json
+D:\test projects\tomas\src\Kalamak.Worker\bin\Debug\net8.0\Kalamak.Worker.exe
+D:\test projects\tomas\src\Kalamak.Worker\bin\Debug\net8.0\Kalamak.Worker.deps.json
+D:\test projects\tomas\src\Kalamak.Worker\bin\Debug\net8.0\Kalamak.Worker.runtimeconfig.json
+D:\test projects\tomas\src\Kalamak.Worker\bin\Debug\net8.0\Kalamak.Worker.dll
+D:\test projects\tomas\src\Kalamak.Worker\bin\Debug\net8.0\Kalamak.Worker.pdb
+D:\test projects\tomas\src\Kalamak.Worker\bin\Debug\net8.0\Microsoft.Extensions.Configuration.Binder.dll
+D:\test projects\tomas\src\Kalamak.Worker\bin\Debug\net8.0\Microsoft.Extensions.Configuration.FileExtensions.dll
+D:\test projects\tomas\src\Kalamak.Worker\bin\Debug\net8.0\Microsoft.Extensions.Configuration.Json.dll
+D:\test projects\tomas\src\Kalamak.Worker\bin\Debug\net8.0\Microsoft.Extensions.Configuration.UserSecrets.dll
+D:\test projects\tomas\src\Kalamak.Worker\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.dll
+D:\test projects\tomas\src\Kalamak.Worker\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+D:\test projects\tomas\src\Kalamak.Worker\bin\Debug\net8.0\Microsoft.Extensions.Diagnostics.dll
+D:\test projects\tomas\src\Kalamak.Worker\bin\Debug\net8.0\Microsoft.Extensions.Diagnostics.Abstractions.dll
+D:\test projects\tomas\src\Kalamak.Worker\bin\Debug\net8.0\Microsoft.Extensions.Hosting.dll
+D:\test projects\tomas\src\Kalamak.Worker\bin\Debug\net8.0\Microsoft.Extensions.Hosting.Abstractions.dll
+D:\test projects\tomas\src\Kalamak.Worker\bin\Debug\net8.0\Microsoft.Extensions.Logging.dll
+D:\test projects\tomas\src\Kalamak.Worker\bin\Debug\net8.0\Microsoft.Extensions.Logging.Abstractions.dll
+D:\test projects\tomas\src\Kalamak.Worker\bin\Debug\net8.0\Microsoft.Extensions.Logging.Configuration.dll
+D:\test projects\tomas\src\Kalamak.Worker\bin\Debug\net8.0\Microsoft.Extensions.Logging.Console.dll
+D:\test projects\tomas\src\Kalamak.Worker\bin\Debug\net8.0\Microsoft.Extensions.Logging.Debug.dll
+D:\test projects\tomas\src\Kalamak.Worker\bin\Debug\net8.0\Microsoft.Extensions.Logging.EventLog.dll
+D:\test projects\tomas\src\Kalamak.Worker\bin\Debug\net8.0\Microsoft.Extensions.Logging.EventSource.dll
+D:\test projects\tomas\src\Kalamak.Worker\bin\Debug\net8.0\Microsoft.Extensions.Options.dll
+D:\test projects\tomas\src\Kalamak.Worker\bin\Debug\net8.0\System.Diagnostics.EventLog.dll
+D:\test projects\tomas\src\Kalamak.Worker\bin\Debug\net8.0\runtimes\win\lib\net8.0\System.Diagnostics.EventLog.dll
+D:\test projects\tomas\src\Kalamak.Worker\bin\Debug\net8.0\Kalamak.Application.dll
+D:\test projects\tomas\src\Kalamak.Worker\bin\Debug\net8.0\Kalamak.Contracts.dll
+D:\test projects\tomas\src\Kalamak.Worker\bin\Debug\net8.0\Kalamak.Domain.dll
+D:\test projects\tomas\src\Kalamak.Worker\bin\Debug\net8.0\Kalamak.Infrastructure.dll
+D:\test projects\tomas\src\Kalamak.Worker\bin\Debug\net8.0\Kalamak.Application.pdb
+D:\test projects\tomas\src\Kalamak.Worker\bin\Debug\net8.0\Kalamak.Infrastructure.pdb
+D:\test projects\tomas\src\Kalamak.Worker\bin\Debug\net8.0\Kalamak.Contracts.pdb
+D:\test projects\tomas\src\Kalamak.Worker\bin\Debug\net8.0\Kalamak.Domain.pdb
+D:\test projects\tomas\src\Kalamak.Worker\obj\Debug\net8.0\Kalamak.Worker.csproj.AssemblyReference.cache
+D:\test projects\tomas\src\Kalamak.Worker\obj\Debug\net8.0\Kalamak.Worker.GeneratedMSBuildEditorConfig.editorconfig
+D:\test projects\tomas\src\Kalamak.Worker\obj\Debug\net8.0\Kalamak.Worker.AssemblyInfoInputs.cache
+D:\test projects\tomas\src\Kalamak.Worker\obj\Debug\net8.0\Kalamak.Worker.AssemblyInfo.cs
+D:\test projects\tomas\src\Kalamak.Worker\obj\Debug\net8.0\Kalamak.Worker.csproj.CoreCompileInputs.cache
+D:\test projects\tomas\src\Kalamak.Worker\obj\Debug\net8.0\Kalamak..FEC57A0D.Up2Date
+D:\test projects\tomas\src\Kalamak.Worker\obj\Debug\net8.0\Kalamak.Worker.dll
+D:\test projects\tomas\src\Kalamak.Worker\obj\Debug\net8.0\refint\Kalamak.Worker.dll
+D:\test projects\tomas\src\Kalamak.Worker\obj\Debug\net8.0\Kalamak.Worker.pdb
+D:\test projects\tomas\src\Kalamak.Worker\obj\Debug\net8.0\Kalamak.Worker.genruntimeconfig.cache
+D:\test projects\tomas\src\Kalamak.Worker\obj\Debug\net8.0\ref\Kalamak.Worker.dll
+D:\test projects\tomas\src\Kalamak.Worker\bin\Debug\net8.0\Azure.Core.dll
+D:\test projects\tomas\src\Kalamak.Worker\bin\Debug\net8.0\Azure.Identity.dll
+D:\test projects\tomas\src\Kalamak.Worker\bin\Debug\net8.0\Microsoft.AspNetCore.Cryptography.Internal.dll
+D:\test projects\tomas\src\Kalamak.Worker\bin\Debug\net8.0\Microsoft.AspNetCore.Cryptography.KeyDerivation.dll
+D:\test projects\tomas\src\Kalamak.Worker\bin\Debug\net8.0\Microsoft.AspNetCore.Identity.EntityFrameworkCore.dll
+D:\test projects\tomas\src\Kalamak.Worker\bin\Debug\net8.0\Microsoft.Bcl.AsyncInterfaces.dll
+D:\test projects\tomas\src\Kalamak.Worker\bin\Debug\net8.0\Microsoft.Data.SqlClient.dll
+D:\test projects\tomas\src\Kalamak.Worker\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.dll
+D:\test projects\tomas\src\Kalamak.Worker\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+D:\test projects\tomas\src\Kalamak.Worker\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Relational.dll
+D:\test projects\tomas\src\Kalamak.Worker\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+D:\test projects\tomas\src\Kalamak.Worker\bin\Debug\net8.0\Microsoft.Extensions.Caching.Memory.dll
+D:\test projects\tomas\src\Kalamak.Worker\bin\Debug\net8.0\Microsoft.Extensions.Identity.Core.dll
+D:\test projects\tomas\src\Kalamak.Worker\bin\Debug\net8.0\Microsoft.Extensions.Identity.Stores.dll
+D:\test projects\tomas\src\Kalamak.Worker\bin\Debug\net8.0\Microsoft.Identity.Client.dll
+D:\test projects\tomas\src\Kalamak.Worker\bin\Debug\net8.0\Microsoft.Identity.Client.Extensions.Msal.dll
+D:\test projects\tomas\src\Kalamak.Worker\bin\Debug\net8.0\Microsoft.IdentityModel.Abstractions.dll
+D:\test projects\tomas\src\Kalamak.Worker\bin\Debug\net8.0\Microsoft.IdentityModel.JsonWebTokens.dll
+D:\test projects\tomas\src\Kalamak.Worker\bin\Debug\net8.0\Microsoft.IdentityModel.Logging.dll
+D:\test projects\tomas\src\Kalamak.Worker\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.dll
+D:\test projects\tomas\src\Kalamak.Worker\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+D:\test projects\tomas\src\Kalamak.Worker\bin\Debug\net8.0\Microsoft.IdentityModel.Tokens.dll
+D:\test projects\tomas\src\Kalamak.Worker\bin\Debug\net8.0\Microsoft.SqlServer.Server.dll
+D:\test projects\tomas\src\Kalamak.Worker\bin\Debug\net8.0\Microsoft.Win32.SystemEvents.dll
+D:\test projects\tomas\src\Kalamak.Worker\bin\Debug\net8.0\System.ClientModel.dll
+D:\test projects\tomas\src\Kalamak.Worker\bin\Debug\net8.0\System.Configuration.ConfigurationManager.dll
+D:\test projects\tomas\src\Kalamak.Worker\bin\Debug\net8.0\System.Drawing.Common.dll
+D:\test projects\tomas\src\Kalamak.Worker\bin\Debug\net8.0\System.IdentityModel.Tokens.Jwt.dll
+D:\test projects\tomas\src\Kalamak.Worker\bin\Debug\net8.0\System.Memory.Data.dll
+D:\test projects\tomas\src\Kalamak.Worker\bin\Debug\net8.0\System.Runtime.Caching.dll
+D:\test projects\tomas\src\Kalamak.Worker\bin\Debug\net8.0\System.Security.Cryptography.ProtectedData.dll
+D:\test projects\tomas\src\Kalamak.Worker\bin\Debug\net8.0\System.Security.Permissions.dll
+D:\test projects\tomas\src\Kalamak.Worker\bin\Debug\net8.0\System.Windows.Extensions.dll
+D:\test projects\tomas\src\Kalamak.Worker\bin\Debug\net8.0\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+D:\test projects\tomas\src\Kalamak.Worker\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+D:\test projects\tomas\src\Kalamak.Worker\bin\Debug\net8.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+D:\test projects\tomas\src\Kalamak.Worker\bin\Debug\net8.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\test projects\tomas\src\Kalamak.Worker\bin\Debug\net8.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\test projects\tomas\src\Kalamak.Worker\bin\Debug\net8.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+D:\test projects\tomas\src\Kalamak.Worker\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Win32.SystemEvents.dll
+D:\test projects\tomas\src\Kalamak.Worker\bin\Debug\net8.0\runtimes\unix\lib\net6.0\System.Drawing.Common.dll
+D:\test projects\tomas\src\Kalamak.Worker\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Drawing.Common.dll
+D:\test projects\tomas\src\Kalamak.Worker\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+D:\test projects\tomas\src\Kalamak.Worker\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Security.Cryptography.ProtectedData.dll
+D:\test projects\tomas\src\Kalamak.Worker\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Windows.Extensions.dll
+D:\test projects\tomas\src\Kalamak.Worker\bin\Debug\net8.0\FirebaseAdmin.dll
+D:\test projects\tomas\src\Kalamak.Worker\bin\Debug\net8.0\Google.Api.Gax.dll
+D:\test projects\tomas\src\Kalamak.Worker\bin\Debug\net8.0\Google.Api.Gax.Rest.dll
+D:\test projects\tomas\src\Kalamak.Worker\bin\Debug\net8.0\Google.Apis.dll
+D:\test projects\tomas\src\Kalamak.Worker\bin\Debug\net8.0\Google.Apis.Auth.dll
+D:\test projects\tomas\src\Kalamak.Worker\bin\Debug\net8.0\Google.Apis.Core.dll
+D:\test projects\tomas\src\Kalamak.Worker\bin\Debug\net8.0\Hangfire.AspNetCore.dll
+D:\test projects\tomas\src\Kalamak.Worker\bin\Debug\net8.0\Hangfire.Core.dll
+D:\test projects\tomas\src\Kalamak.Worker\bin\Debug\net8.0\Hangfire.NetCore.dll
+D:\test projects\tomas\src\Kalamak.Worker\bin\Debug\net8.0\Hangfire.SqlServer.dll
+D:\test projects\tomas\src\Kalamak.Worker\bin\Debug\net8.0\Newtonsoft.Json.dll
+D:\test projects\tomas\src\Kalamak.Worker\bin\Debug\net8.0\System.CodeDom.dll
+D:\test projects\tomas\src\Kalamak.Worker\bin\Debug\net8.0\System.Management.dll
+D:\test projects\tomas\src\Kalamak.Worker\bin\Debug\net8.0\ca\Hangfire.Core.resources.dll
+D:\test projects\tomas\src\Kalamak.Worker\bin\Debug\net8.0\de\Hangfire.Core.resources.dll
+D:\test projects\tomas\src\Kalamak.Worker\bin\Debug\net8.0\es\Hangfire.Core.resources.dll
+D:\test projects\tomas\src\Kalamak.Worker\bin\Debug\net8.0\fa\Hangfire.Core.resources.dll
+D:\test projects\tomas\src\Kalamak.Worker\bin\Debug\net8.0\fr\Hangfire.Core.resources.dll
+D:\test projects\tomas\src\Kalamak.Worker\bin\Debug\net8.0\nb\Hangfire.Core.resources.dll
+D:\test projects\tomas\src\Kalamak.Worker\bin\Debug\net8.0\nl\Hangfire.Core.resources.dll
+D:\test projects\tomas\src\Kalamak.Worker\bin\Debug\net8.0\pt-BR\Hangfire.Core.resources.dll
+D:\test projects\tomas\src\Kalamak.Worker\bin\Debug\net8.0\pt-PT\Hangfire.Core.resources.dll
+D:\test projects\tomas\src\Kalamak.Worker\bin\Debug\net8.0\pt\Hangfire.Core.resources.dll
+D:\test projects\tomas\src\Kalamak.Worker\bin\Debug\net8.0\sv\Hangfire.Core.resources.dll
+D:\test projects\tomas\src\Kalamak.Worker\bin\Debug\net8.0\tr-TR\Hangfire.Core.resources.dll
+D:\test projects\tomas\src\Kalamak.Worker\bin\Debug\net8.0\zh-TW\Hangfire.Core.resources.dll
+D:\test projects\tomas\src\Kalamak.Worker\bin\Debug\net8.0\zh\Hangfire.Core.resources.dll
+D:\test projects\tomas\src\Kalamak.Worker\bin\Debug\net8.0\runtimes\win\lib\net7.0\System.Management.dll
+D:\temp\KalamakSingleCenter\bin\Debug\net8.0\appsettings.Development.json
+D:\temp\KalamakSingleCenter\bin\Debug\net8.0\appsettings.json
+D:\temp\KalamakSingleCenter\bin\Debug\net8.0\bin\Debug\net10.0\appsettings.Development.json
+D:\temp\KalamakSingleCenter\bin\Debug\net8.0\bin\Debug\net10.0\appsettings.json
+D:\temp\KalamakSingleCenter\bin\Debug\net8.0\bin\Debug\net10.0\Kalamak.Worker.deps.json
+D:\temp\KalamakSingleCenter\bin\Debug\net8.0\bin\Debug\net10.0\Kalamak.Worker.runtimeconfig.json
+D:\temp\KalamakSingleCenter\bin\Debug\net8.0\bin\Debug\net8.0\appsettings.Development.json
+D:\temp\KalamakSingleCenter\bin\Debug\net8.0\bin\Debug\net8.0\appsettings.json
+D:\temp\KalamakSingleCenter\bin\Debug\net8.0\bin\Debug\net8.0\Kalamak.Worker.deps.json
+D:\temp\KalamakSingleCenter\bin\Debug\net8.0\bin\Debug\net8.0\Kalamak.Worker.runtimeconfig.json
+D:\temp\KalamakSingleCenter\bin\Debug\net8.0\Kalamak.Worker.exe
+D:\temp\KalamakSingleCenter\bin\Debug\net8.0\Kalamak.Worker.deps.json
+D:\temp\KalamakSingleCenter\bin\Debug\net8.0\Kalamak.Worker.runtimeconfig.json
+D:\temp\KalamakSingleCenter\bin\Debug\net8.0\Kalamak.Worker.dll
+D:\temp\KalamakSingleCenter\bin\Debug\net8.0\Kalamak.Worker.pdb
+D:\temp\KalamakFinal2\bin\Debug\net8.0\appsettings.Development.json
+D:\temp\KalamakFinal2\bin\Debug\net8.0\appsettings.json
+D:\temp\KalamakFinal2\bin\Debug\net8.0\bin\Debug\net8.0\appsettings.Development.json
+D:\temp\KalamakFinal2\bin\Debug\net8.0\bin\Debug\net8.0\appsettings.json
+D:\temp\KalamakFinal2\bin\Debug\net8.0\bin\Debug\net10.0\appsettings.Development.json
+D:\temp\KalamakFinal2\bin\Debug\net8.0\bin\Debug\net10.0\appsettings.json
+D:\temp\KalamakFinal2\bin\Debug\net8.0\bin\Debug\net10.0\Kalamak.Worker.deps.json
+D:\temp\KalamakFinal2\bin\Debug\net8.0\bin\Debug\net10.0\Kalamak.Worker.runtimeconfig.json
+D:\temp\KalamakFinal2\bin\Debug\net8.0\bin\Debug\net8.0\Kalamak.Worker.deps.json
+D:\temp\KalamakFinal2\bin\Debug\net8.0\bin\Debug\net8.0\Kalamak.Worker.runtimeconfig.json
+D:\temp\KalamakFinal2\bin\Debug\net8.0\Kalamak.Worker.exe
+D:\temp\KalamakFinal2\bin\Debug\net8.0\Kalamak.Worker.deps.json
+D:\temp\KalamakFinal2\bin\Debug\net8.0\Kalamak.Worker.runtimeconfig.json
+D:\temp\KalamakFinal2\bin\Debug\net8.0\Kalamak.Worker.dll
+D:\temp\KalamakFinal2\bin\Debug\net8.0\Kalamak.Worker.pdb
+D:\test projects\tomas\tomas\src\Kalamak.Worker\bin\Debug\net8.0\appsettings.Development.json
+D:\test projects\tomas\tomas\src\Kalamak.Worker\bin\Debug\net8.0\appsettings.json
+D:\test projects\tomas\tomas\src\Kalamak.Worker\bin\Debug\net8.0\Kalamak.Worker.exe
+D:\test projects\tomas\tomas\src\Kalamak.Worker\bin\Debug\net8.0\Kalamak.Worker.deps.json
+D:\test projects\tomas\tomas\src\Kalamak.Worker\bin\Debug\net8.0\Kalamak.Worker.runtimeconfig.json
+D:\test projects\tomas\tomas\src\Kalamak.Worker\bin\Debug\net8.0\Kalamak.Worker.dll
+D:\test projects\tomas\tomas\src\Kalamak.Worker\bin\Debug\net8.0\Kalamak.Worker.pdb
+D:\test projects\tomas\tomas\src\Kalamak.Worker\bin\Debug\net8.0\Azure.Core.dll
+D:\test projects\tomas\tomas\src\Kalamak.Worker\bin\Debug\net8.0\Azure.Identity.dll
+D:\test projects\tomas\tomas\src\Kalamak.Worker\bin\Debug\net8.0\FirebaseAdmin.dll
+D:\test projects\tomas\tomas\src\Kalamak.Worker\bin\Debug\net8.0\Google.Api.Gax.dll
+D:\test projects\tomas\tomas\src\Kalamak.Worker\bin\Debug\net8.0\Google.Api.Gax.Rest.dll
+D:\test projects\tomas\tomas\src\Kalamak.Worker\bin\Debug\net8.0\Google.Apis.dll
+D:\test projects\tomas\tomas\src\Kalamak.Worker\bin\Debug\net8.0\Google.Apis.Auth.dll
+D:\test projects\tomas\tomas\src\Kalamak.Worker\bin\Debug\net8.0\Google.Apis.Core.dll
+D:\test projects\tomas\tomas\src\Kalamak.Worker\bin\Debug\net8.0\Hangfire.AspNetCore.dll
+D:\test projects\tomas\tomas\src\Kalamak.Worker\bin\Debug\net8.0\Hangfire.Core.dll
+D:\test projects\tomas\tomas\src\Kalamak.Worker\bin\Debug\net8.0\Hangfire.NetCore.dll
+D:\test projects\tomas\tomas\src\Kalamak.Worker\bin\Debug\net8.0\Hangfire.SqlServer.dll
+D:\test projects\tomas\tomas\src\Kalamak.Worker\bin\Debug\net8.0\Microsoft.AspNetCore.Cryptography.Internal.dll
+D:\test projects\tomas\tomas\src\Kalamak.Worker\bin\Debug\net8.0\Microsoft.AspNetCore.Cryptography.KeyDerivation.dll
+D:\test projects\tomas\tomas\src\Kalamak.Worker\bin\Debug\net8.0\Microsoft.AspNetCore.Identity.EntityFrameworkCore.dll
+D:\test projects\tomas\tomas\src\Kalamak.Worker\bin\Debug\net8.0\Microsoft.Bcl.AsyncInterfaces.dll
+D:\test projects\tomas\tomas\src\Kalamak.Worker\bin\Debug\net8.0\Microsoft.Data.SqlClient.dll
+D:\test projects\tomas\tomas\src\Kalamak.Worker\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.dll
+D:\test projects\tomas\tomas\src\Kalamak.Worker\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+D:\test projects\tomas\tomas\src\Kalamak.Worker\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Relational.dll
+D:\test projects\tomas\tomas\src\Kalamak.Worker\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+D:\test projects\tomas\tomas\src\Kalamak.Worker\bin\Debug\net8.0\Microsoft.Extensions.Caching.Memory.dll
+D:\test projects\tomas\tomas\src\Kalamak.Worker\bin\Debug\net8.0\Microsoft.Extensions.Configuration.Binder.dll
+D:\test projects\tomas\tomas\src\Kalamak.Worker\bin\Debug\net8.0\Microsoft.Extensions.Configuration.FileExtensions.dll
+D:\test projects\tomas\tomas\src\Kalamak.Worker\bin\Debug\net8.0\Microsoft.Extensions.Configuration.Json.dll
+D:\test projects\tomas\tomas\src\Kalamak.Worker\bin\Debug\net8.0\Microsoft.Extensions.Configuration.UserSecrets.dll
+D:\test projects\tomas\tomas\src\Kalamak.Worker\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.dll
+D:\test projects\tomas\tomas\src\Kalamak.Worker\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+D:\test projects\tomas\tomas\src\Kalamak.Worker\bin\Debug\net8.0\Microsoft.Extensions.Diagnostics.dll
+D:\test projects\tomas\tomas\src\Kalamak.Worker\bin\Debug\net8.0\Microsoft.Extensions.Diagnostics.Abstractions.dll
+D:\test projects\tomas\tomas\src\Kalamak.Worker\bin\Debug\net8.0\Microsoft.Extensions.Hosting.dll
+D:\test projects\tomas\tomas\src\Kalamak.Worker\bin\Debug\net8.0\Microsoft.Extensions.Hosting.Abstractions.dll
+D:\test projects\tomas\tomas\src\Kalamak.Worker\bin\Debug\net8.0\Microsoft.Extensions.Identity.Core.dll
+D:\test projects\tomas\tomas\src\Kalamak.Worker\bin\Debug\net8.0\Microsoft.Extensions.Identity.Stores.dll
+D:\test projects\tomas\tomas\src\Kalamak.Worker\bin\Debug\net8.0\Microsoft.Extensions.Logging.dll
+D:\test projects\tomas\tomas\src\Kalamak.Worker\bin\Debug\net8.0\Microsoft.Extensions.Logging.Abstractions.dll
+D:\test projects\tomas\tomas\src\Kalamak.Worker\bin\Debug\net8.0\Microsoft.Extensions.Logging.Configuration.dll
+D:\test projects\tomas\tomas\src\Kalamak.Worker\bin\Debug\net8.0\Microsoft.Extensions.Logging.Console.dll
+D:\test projects\tomas\tomas\src\Kalamak.Worker\bin\Debug\net8.0\Microsoft.Extensions.Logging.Debug.dll
+D:\test projects\tomas\tomas\src\Kalamak.Worker\bin\Debug\net8.0\Microsoft.Extensions.Logging.EventLog.dll
+D:\test projects\tomas\tomas\src\Kalamak.Worker\bin\Debug\net8.0\Microsoft.Extensions.Logging.EventSource.dll
+D:\test projects\tomas\tomas\src\Kalamak.Worker\bin\Debug\net8.0\Microsoft.Extensions.Options.dll
+D:\test projects\tomas\tomas\src\Kalamak.Worker\bin\Debug\net8.0\Microsoft.Identity.Client.dll
+D:\test projects\tomas\tomas\src\Kalamak.Worker\bin\Debug\net8.0\Microsoft.Identity.Client.Extensions.Msal.dll
+D:\test projects\tomas\tomas\src\Kalamak.Worker\bin\Debug\net8.0\Microsoft.IdentityModel.Abstractions.dll
+D:\test projects\tomas\tomas\src\Kalamak.Worker\bin\Debug\net8.0\Microsoft.IdentityModel.JsonWebTokens.dll
+D:\test projects\tomas\tomas\src\Kalamak.Worker\bin\Debug\net8.0\Microsoft.IdentityModel.Logging.dll
+D:\test projects\tomas\tomas\src\Kalamak.Worker\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.dll
+D:\test projects\tomas\tomas\src\Kalamak.Worker\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+D:\test projects\tomas\tomas\src\Kalamak.Worker\bin\Debug\net8.0\Microsoft.IdentityModel.Tokens.dll
+D:\test projects\tomas\tomas\src\Kalamak.Worker\bin\Debug\net8.0\Microsoft.SqlServer.Server.dll
+D:\test projects\tomas\tomas\src\Kalamak.Worker\bin\Debug\net8.0\Microsoft.Win32.SystemEvents.dll
+D:\test projects\tomas\tomas\src\Kalamak.Worker\bin\Debug\net8.0\Newtonsoft.Json.dll
+D:\test projects\tomas\tomas\src\Kalamak.Worker\bin\Debug\net8.0\System.ClientModel.dll
+D:\test projects\tomas\tomas\src\Kalamak.Worker\bin\Debug\net8.0\System.CodeDom.dll
+D:\test projects\tomas\tomas\src\Kalamak.Worker\bin\Debug\net8.0\System.Configuration.ConfigurationManager.dll
+D:\test projects\tomas\tomas\src\Kalamak.Worker\bin\Debug\net8.0\System.Diagnostics.EventLog.dll
+D:\test projects\tomas\tomas\src\Kalamak.Worker\bin\Debug\net8.0\System.Drawing.Common.dll
+D:\test projects\tomas\tomas\src\Kalamak.Worker\bin\Debug\net8.0\System.IdentityModel.Tokens.Jwt.dll
+D:\test projects\tomas\tomas\src\Kalamak.Worker\bin\Debug\net8.0\System.Management.dll
+D:\test projects\tomas\tomas\src\Kalamak.Worker\bin\Debug\net8.0\System.Memory.Data.dll
+D:\test projects\tomas\tomas\src\Kalamak.Worker\bin\Debug\net8.0\System.Runtime.Caching.dll
+D:\test projects\tomas\tomas\src\Kalamak.Worker\bin\Debug\net8.0\System.Security.Cryptography.ProtectedData.dll
+D:\test projects\tomas\tomas\src\Kalamak.Worker\bin\Debug\net8.0\System.Security.Permissions.dll
+D:\test projects\tomas\tomas\src\Kalamak.Worker\bin\Debug\net8.0\System.Windows.Extensions.dll
+D:\test projects\tomas\tomas\src\Kalamak.Worker\bin\Debug\net8.0\ca\Hangfire.Core.resources.dll
+D:\test projects\tomas\tomas\src\Kalamak.Worker\bin\Debug\net8.0\de\Hangfire.Core.resources.dll
+D:\test projects\tomas\tomas\src\Kalamak.Worker\bin\Debug\net8.0\es\Hangfire.Core.resources.dll
+D:\test projects\tomas\tomas\src\Kalamak.Worker\bin\Debug\net8.0\fa\Hangfire.Core.resources.dll
+D:\test projects\tomas\tomas\src\Kalamak.Worker\bin\Debug\net8.0\fr\Hangfire.Core.resources.dll
+D:\test projects\tomas\tomas\src\Kalamak.Worker\bin\Debug\net8.0\nb\Hangfire.Core.resources.dll
+D:\test projects\tomas\tomas\src\Kalamak.Worker\bin\Debug\net8.0\nl\Hangfire.Core.resources.dll
+D:\test projects\tomas\tomas\src\Kalamak.Worker\bin\Debug\net8.0\pt-BR\Hangfire.Core.resources.dll
+D:\test projects\tomas\tomas\src\Kalamak.Worker\bin\Debug\net8.0\pt-PT\Hangfire.Core.resources.dll
+D:\test projects\tomas\tomas\src\Kalamak.Worker\bin\Debug\net8.0\pt\Hangfire.Core.resources.dll
+D:\test projects\tomas\tomas\src\Kalamak.Worker\bin\Debug\net8.0\sv\Hangfire.Core.resources.dll
+D:\test projects\tomas\tomas\src\Kalamak.Worker\bin\Debug\net8.0\tr-TR\Hangfire.Core.resources.dll
+D:\test projects\tomas\tomas\src\Kalamak.Worker\bin\Debug\net8.0\zh-TW\Hangfire.Core.resources.dll
+D:\test projects\tomas\tomas\src\Kalamak.Worker\bin\Debug\net8.0\zh\Hangfire.Core.resources.dll
+D:\test projects\tomas\tomas\src\Kalamak.Worker\bin\Debug\net8.0\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+D:\test projects\tomas\tomas\src\Kalamak.Worker\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+D:\test projects\tomas\tomas\src\Kalamak.Worker\bin\Debug\net8.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+D:\test projects\tomas\tomas\src\Kalamak.Worker\bin\Debug\net8.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\test projects\tomas\tomas\src\Kalamak.Worker\bin\Debug\net8.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\test projects\tomas\tomas\src\Kalamak.Worker\bin\Debug\net8.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+D:\test projects\tomas\tomas\src\Kalamak.Worker\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Win32.SystemEvents.dll
+D:\test projects\tomas\tomas\src\Kalamak.Worker\bin\Debug\net8.0\runtimes\win\lib\net8.0\System.Diagnostics.EventLog.dll
+D:\test projects\tomas\tomas\src\Kalamak.Worker\bin\Debug\net8.0\runtimes\unix\lib\net6.0\System.Drawing.Common.dll
+D:\test projects\tomas\tomas\src\Kalamak.Worker\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Drawing.Common.dll
+D:\test projects\tomas\tomas\src\Kalamak.Worker\bin\Debug\net8.0\runtimes\win\lib\net7.0\System.Management.dll
+D:\test projects\tomas\tomas\src\Kalamak.Worker\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+D:\test projects\tomas\tomas\src\Kalamak.Worker\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Security.Cryptography.ProtectedData.dll
+D:\test projects\tomas\tomas\src\Kalamak.Worker\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Windows.Extensions.dll
+D:\test projects\tomas\tomas\src\Kalamak.Worker\bin\Debug\net8.0\Kalamak.Application.dll
+D:\test projects\tomas\tomas\src\Kalamak.Worker\bin\Debug\net8.0\Kalamak.Contracts.dll
+D:\test projects\tomas\tomas\src\Kalamak.Worker\bin\Debug\net8.0\Kalamak.Domain.dll
+D:\test projects\tomas\tomas\src\Kalamak.Worker\bin\Debug\net8.0\Kalamak.Infrastructure.dll
+D:\test projects\tomas\tomas\src\Kalamak.Worker\bin\Debug\net8.0\Kalamak.Application.pdb
+D:\test projects\tomas\tomas\src\Kalamak.Worker\bin\Debug\net8.0\Kalamak.Infrastructure.pdb
+D:\test projects\tomas\tomas\src\Kalamak.Worker\bin\Debug\net8.0\Kalamak.Contracts.pdb
+D:\test projects\tomas\tomas\src\Kalamak.Worker\bin\Debug\net8.0\Kalamak.Domain.pdb
+D:\test projects\tomas\tomas\src\Kalamak.Worker\obj\Debug\net8.0\Kalamak.Worker.csproj.AssemblyReference.cache
+D:\test projects\tomas\tomas\src\Kalamak.Worker\obj\Debug\net8.0\Kalamak.Worker.GeneratedMSBuildEditorConfig.editorconfig
+D:\test projects\tomas\tomas\src\Kalamak.Worker\obj\Debug\net8.0\Kalamak.Worker.AssemblyInfoInputs.cache
+D:\test projects\tomas\tomas\src\Kalamak.Worker\obj\Debug\net8.0\Kalamak.Worker.AssemblyInfo.cs
+D:\test projects\tomas\tomas\src\Kalamak.Worker\obj\Debug\net8.0\Kalamak.Worker.csproj.CoreCompileInputs.cache
+D:\test projects\tomas\tomas\src\Kalamak.Worker\obj\Debug\net8.0\Kalamak..FEC57A0D.Up2Date
+D:\test projects\tomas\tomas\src\Kalamak.Worker\obj\Debug\net8.0\Kalamak.Worker.dll
+D:\test projects\tomas\tomas\src\Kalamak.Worker\obj\Debug\net8.0\refint\Kalamak.Worker.dll
+D:\test projects\tomas\tomas\src\Kalamak.Worker\obj\Debug\net8.0\Kalamak.Worker.pdb
+D:\test projects\tomas\tomas\src\Kalamak.Worker\obj\Debug\net8.0\Kalamak.Worker.genruntimeconfig.cache
+D:\test projects\tomas\tomas\src\Kalamak.Worker\obj\Debug\net8.0\ref\Kalamak.Worker.dll

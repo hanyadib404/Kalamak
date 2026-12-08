@@ -1,0 +1,45 @@
+D:\test projects\tomas\src\Kalamak.Domain\bin\Debug\net8.0\Kalamak.Domain.deps.json
+D:\test projects\tomas\src\Kalamak.Domain\bin\Debug\net8.0\Kalamak.Domain.dll
+D:\test projects\tomas\src\Kalamak.Domain\bin\Debug\net8.0\Kalamak.Domain.pdb
+D:\test projects\tomas\src\Kalamak.Domain\obj\Debug\net8.0\Kalamak.Domain.GeneratedMSBuildEditorConfig.editorconfig
+D:\test projects\tomas\src\Kalamak.Domain\obj\Debug\net8.0\Kalamak.Domain.AssemblyInfoInputs.cache
+D:\test projects\tomas\src\Kalamak.Domain\obj\Debug\net8.0\Kalamak.Domain.AssemblyInfo.cs
+D:\test projects\tomas\src\Kalamak.Domain\obj\Debug\net8.0\Kalamak.Domain.csproj.CoreCompileInputs.cache
+D:\test projects\tomas\src\Kalamak.Domain\obj\Debug\net8.0\Kalamak.Domain.dll
+D:\test projects\tomas\src\Kalamak.Domain\obj\Debug\net8.0\refint\Kalamak.Domain.dll
+D:\test projects\tomas\src\Kalamak.Domain\obj\Debug\net8.0\Kalamak.Domain.pdb
+D:\test projects\tomas\src\Kalamak.Domain\obj\Debug\net8.0\ref\Kalamak.Domain.dll
+D:\test projects\tomas\src\Kalamak.Domain\obj\Debug\net8.0\Kalamak.Domain.csproj.AssemblyReference.cache
+D:\test projects\tomas\src\Kalamak.Domain\obj\Debug\net8.0\Kalamak..6D27DC1F.Up2Date
+D:\temp\KalamakBuild\bin\Debug\net8.0\Kalamak.Domain.deps.json
+D:\temp\KalamakBuild\bin\Debug\net8.0\Kalamak.Domain.dll
+D:\temp\KalamakBuild\bin\Debug\net8.0\Kalamak.Domain.pdb
+D:\temp\KalamakBuild2\bin\Debug\net8.0\Kalamak.Domain.deps.json
+D:\temp\KalamakBuild2\bin\Debug\net8.0\Kalamak.Domain.dll
+D:\temp\KalamakBuild2\bin\Debug\net8.0\Kalamak.Domain.pdb
+D:\temp\KalamakEfBuild\bin\Debug\net8.0\Kalamak.Domain.deps.json
+D:\temp\KalamakEfBuild\bin\Debug\net8.0\Kalamak.Domain.dll
+D:\temp\KalamakEfBuild\bin\Debug\net8.0\Kalamak.Domain.pdb
+D:\temp\KalamakSingleCenter\bin\Debug\net8.0\Kalamak.Domain.deps.json
+D:\temp\KalamakSingleCenter\bin\Debug\net8.0\Kalamak.Domain.dll
+D:\temp\KalamakSingleCenter\bin\Debug\net8.0\Kalamak.Domain.pdb
+D:\temp\KalamakFinal\bin\Debug\net8.0\Kalamak.Domain.deps.json
+D:\temp\KalamakFinal\bin\Debug\net8.0\Kalamak.Domain.dll
+D:\temp\KalamakFinal\bin\Debug\net8.0\Kalamak.Domain.pdb
+D:\temp\KalamakFinal2\bin\Debug\net8.0\Kalamak.Domain.deps.json
+D:\temp\KalamakFinal2\bin\Debug\net8.0\Kalamak.Domain.dll
+D:\temp\KalamakFinal2\bin\Debug\net8.0\Kalamak.Domain.pdb
+D:\test projects\tomas\tomas\src\Kalamak.Domain\bin\Debug\net8.0\Kalamak.Domain.deps.json
+D:\test projects\tomas\tomas\src\Kalamak.Domain\bin\Debug\net8.0\Kalamak.Domain.dll
+D:\test projects\tomas\tomas\src\Kalamak.Domain\bin\Debug\net8.0\Kalamak.Domain.pdb
+D:\test projects\tomas\tomas\src\Kalamak.Domain\obj\Debug\net8.0\Kalamak.Domain.csproj.AssemblyReference.cache
+D:\test projects\tomas\tomas\src\Kalamak.Domain\obj\Debug\net8.0\Kalamak.Domain.GeneratedMSBuildEditorConfig.editorconfig
+D:\test projects\tomas\tomas\src\Kalamak.Domain\obj\Debug\net8.0\Kalamak.Domain.AssemblyInfoInputs.cache
+D:\test projects\tomas\tomas\src\Kalamak.Domain\obj\Debug\net8.0\Kalamak.Domain.AssemblyInfo.cs
+D:\test projects\tomas\tomas\src\Kalamak.Domain\obj\Debug\net8.0\Kalamak.Domain.csproj.CoreCompileInputs.cache
+D:\test projects\tomas\tomas\src\Kalamak.Domain\obj\Debug\net8.0\Kalamak.Domain.dll
+D:\test projects\tomas\tomas\src\Kalamak.Domain\obj\Debug\net8.0\refint\Kalamak.Domain.dll
+D:\test projects\tomas\tomas\src\Kalamak.Domain\obj\Debug\net8.0\Kalamak.Domain.pdb
+D:\test projects\tomas\tomas\src\Kalamak.Domain\obj\Debug\net8.0\ref\Kalamak.Domain.dll
+\\.\nul\Kalamak.Domain.dll
+D:\test projects\tomas\tomas\src\Kalamak.Domain\obj\Debug\net8.0\Kalamak..6D27DC1F.Up2Date

@@ -1,0 +1,25 @@
+@import '@angular/material/prebuilt-themes/indigo-pink.css';
+
+:root {
+  --primary: #4f46e5;
+  --primary-dark: #3730a3;
+  --accent: #10b981;
+  --surface: #f8fafc;
+  --text: #172033;
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; min-height: 100%; }
+body {
+  direction: rtl;
+  font-family: "Segoe UI", Tahoma, Arial, sans-serif;
+  color: var(--text);
+  background: var(--surface);
+}
+a { color: inherit; }
+.page { max-width: 1180px; margin-inline: auto; padding: 24px; }
+.card-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px; }
+.full-width { width: 100%; }
+.muted { color: #64748b; }
+
+/* Set while a dialog is open so the page behind it does not scroll. */
+body.dialog-open { overflow: hidden; }

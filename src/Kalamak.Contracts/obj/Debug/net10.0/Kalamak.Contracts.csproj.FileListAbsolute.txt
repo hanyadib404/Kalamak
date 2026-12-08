@@ -1,0 +1,11 @@
+D:\test projects\tomas\src\Kalamak.Contracts\bin\Debug\net10.0\Kalamak.Contracts.deps.json
+D:\test projects\tomas\src\Kalamak.Contracts\bin\Debug\net10.0\Kalamak.Contracts.dll
+D:\test projects\tomas\src\Kalamak.Contracts\bin\Debug\net10.0\Kalamak.Contracts.pdb
+D:\test projects\tomas\src\Kalamak.Contracts\obj\Debug\net10.0\Kalamak.Contracts.GeneratedMSBuildEditorConfig.editorconfig
+D:\test projects\tomas\src\Kalamak.Contracts\obj\Debug\net10.0\Kalamak.Contracts.AssemblyInfoInputs.cache
+D:\test projects\tomas\src\Kalamak.Contracts\obj\Debug\net10.0\Kalamak.Contracts.AssemblyInfo.cs
+D:\test projects\tomas\src\Kalamak.Contracts\obj\Debug\net10.0\Kalamak.Contracts.csproj.CoreCompileInputs.cache
+D:\test projects\tomas\src\Kalamak.Contracts\obj\Debug\net10.0\Kalamak.Contracts.dll
+D:\test projects\tomas\src\Kalamak.Contracts\obj\Debug\net10.0\refint\Kalamak.Contracts.dll
+D:\test projects\tomas\src\Kalamak.Contracts\obj\Debug\net10.0\Kalamak.Contracts.pdb
+D:\test projects\tomas\src\Kalamak.Contracts\obj\Debug\net10.0\ref\Kalamak.Contracts.dll

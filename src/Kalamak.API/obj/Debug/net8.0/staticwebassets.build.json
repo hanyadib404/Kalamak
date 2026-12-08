@@ -1,0 +1,39 @@
+{
+  "Version": 1,
+  "Hash": "X5WweXYgCplZiTQKcWZoDxpHaW/OAYzXCrgT1mibE1s=",
+  "Source": "Kalamak.API",
+  "BasePath": "_content/Kalamak.API",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [
+    {
+      "Name": "Kalamak.API\\wwwroot",
+      "Source": "Kalamak.API",
+      "ContentRoot": "D:\\test projects\\tomas\\tomas\\src\\Kalamak.API\\wwwroot\\",
+      "BasePath": "_content/Kalamak.API",
+      "Pattern": "**"
+    }
+  ],
+  "Assets": [
+    {
+      "Identity": "D:\\test projects\\tomas\\tomas\\src\\Kalamak.API\\wwwroot\\uploads\\posts\\8cf2c1bcaf4e4076bc0db8ed6b87df39.jpg",
+      "SourceId": "Kalamak.API",
+      "SourceType": "Discovered",
+      "ContentRoot": "D:\\test projects\\tomas\\tomas\\src\\Kalamak.API\\wwwroot\\",
+      "BasePath": "_content/Kalamak.API",
+      "RelativePath": "uploads/posts/8cf2c1bcaf4e4076bc0db8ed6b87df39.jpg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "PreferTarget",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\uploads\\posts\\8cf2c1bcaf4e4076bc0db8ed6b87df39.jpg"
+    }
+  ]
+}

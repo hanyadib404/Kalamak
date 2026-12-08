@@ -1,0 +1,25 @@
+{
+  "Files": [
+    {
+      "Id": "D:\\test projects\\tomas\\tomas\\src\\Kalamak.API\\wwwroot\\uploads\\posts\\8cf2c1bcaf4e4076bc0db8ed6b87df39.jpg",
+      "PackagePath": "staticwebassets\\uploads\\posts\\8cf2c1bcaf4e4076bc0db8ed6b87df39.jpg"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.Kalamak.API.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.build.Kalamak.API.props",
+      "PackagePath": "build\\Kalamak.API.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildMultiTargeting.Kalamak.API.props",
+      "PackagePath": "buildMultiTargeting\\Kalamak.API.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildTransitive.Kalamak.API.props",
+      "PackagePath": "buildTransitive\\Kalamak.API.props"
+    }
+  ],
+  "ElementsToRemove": []
+}

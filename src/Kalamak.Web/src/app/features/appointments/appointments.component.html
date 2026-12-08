@@ -1,0 +1,160 @@
+<div class="calendar">
+  <!-- Toolbar -->
+  <div class="toolbar">
+    <div class="tb-group">
+      <button type="button" class="btn-outline" (click)="today()">اليوم</button>
+      <div class="arrows">
+        <button type="button" class="icon-btn" (click)="step(-1)" [attr.aria-label]="view() === 'week' ? 'الأسبوع السابق' : 'اليوم السابق'">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6" /></svg>
+        </button>
+        <button type="button" class="icon-btn" (click)="step(1)" [attr.aria-label]="view() === 'week' ? 'الأسبوع التالي' : 'اليوم التالي'">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 6l-6 6 6 6" /></svg>
+        </button>
+      </div>
+      <h1 class="range" aria-live="polite">{{ rangeLabel() }}</h1>
+    </div>
+
+    <div class="tb-group">
+      <div class="segmented" role="group" aria-label="طريقة العرض">
+        <button type="button" [class.on]="view() === 'day'" [attr.aria-pressed]="view() === 'day'" (click)="setView('day')">يوم</button>
+        <button type="button" [class.on]="view() === 'week'" [attr.aria-pressed]="view() === 'week'" (click)="setView('week')">أسبوع</button>
+      </div>
+      <button type="button" class="btn-outline sidebar-toggle" [attr.aria-expanded]="sidebarOpen()" aria-controls="cal-sidebar"
+              (click)="sidebarOpen.set(!sidebarOpen())">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16v14H4zM4 10h16M9 3v4M15 3v4" /></svg>
+        التقويم
+      </button>
+    </div>
+  </div>
+
+  @if (loading()) { <div class="progress" role="progressbar" aria-label="جارٍ التحميل"></div> }
+  @if (errorMessage()) { <p class="error" role="alert">{{ errorMessage() }}</p> }
+
+  <div class="body">
+    <!-- Sidebar: month picker + colour legend -->
+    <aside id="cal-sidebar" class="sidebar" [class.open]="sidebarOpen()">
+      <div class="mini">
+        <div class="mini-head">
+          <span class="mini-title">{{ miniTitle() }}</span>
+          <div class="arrows">
+            <button type="button" class="icon-btn sm" (click)="stepMiniMonth(-1)" aria-label="الشهر السابق">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6" /></svg>
+            </button>
+            <button type="button" class="icon-btn sm" (click)="stepMiniMonth(1)" aria-label="الشهر التالي">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 6l-6 6 6 6" /></svg>
+            </button>
+          </div>
+        </div>
+        <div class="mini-grid">
+          @for (l of weekdayLetters; track $index) { <span class="mini-wd">{{ l }}</span> }
+          @for (d of miniDays(); track d.date.getTime()) {
+            <button type="button" class="mini-day"
+                    [class.outside]="d.outside" [class.today]="isToday(d.date)" [class.in-view]="isInView(d.date)"
+                    [attr.aria-current]="isToday(d.date) ? 'date' : null"
+                    (click)="pickDay(d.date)">{{ d.label }}</button>
+          }
+        </div>
+      </div>
+
+      <div class="side-section">
+        <h2>التلوين حسب</h2>
+        <div class="segmented full" role="group" aria-label="التلوين حسب">
+          @for (o of colorOptions(); track o.value) {
+            <button type="button" [class.on]="colorBy() === o.value" [attr.aria-pressed]="colorBy() === o.value" (click)="colorBy.set(o.value)">{{ o.label }}</button>
+          }
+        </div>
+        @if (legend().length) {
+          <ul class="legend">
+            @for (g of legend(); track g.key) {
+              <li><span class="swatch" [style.background]="g.color"></span><span class="lg-label">{{ g.label }}</span><span class="lg-count">{{ g.count }}</span></li>
+            }
+          </ul>
+        } @else if (!loading()) {
+          <p class="muted small">لا توجد مواعيد في هذه الفترة.</p>
+        }
+      </div>
+    </aside>
+    @if (sidebarOpen()) { <div class="sidebar-backdrop" (click)="sidebarOpen.set(false)"></div> }
+
+    <!-- Time grid -->
+    <div class="grid-wrap" #scroller>
+      <div class="grid" [class.single]="days().length === 1" [style.--days]="days().length">
+        <div class="corner"></div>
+        @for (d of days(); track d.getTime()) {
+          <button type="button" class="day-head" [class.today]="isToday(d)" (click)="openDay(d)"
+                  [attr.aria-label]="'عرض يوم ' + weekday(d) + ' ' + dayNum(d)">
+            <span class="wd">{{ weekday(d) }}</span>
+            <span class="dn">{{ dayNum(d) }}</span>
+          </button>
+        }
+
+        <div class="times" [style.height.px]="gridHeight()">
+          @for (h of hours(); track h; let first = $first) {
+            <span class="hour" [style.top.px]="($index) * hourPx">@if (!first) { {{ hourLabel(h) }} }</span>
+          }
+        </div>
+
+        @for (d of days(); track d.getTime(); let i = $index) {
+          <div class="day-col" [class.today]="isToday(d)" [style.height.px]="gridHeight()" [style.--hour]="hourPx + 'px'">
+            @for (p of placedByDay()[i]; track p.appt.id) {
+              <button type="button" class="event"
+                      [class.cancelled]="isCancelled(p.appt.status)"
+                      [class.pending]="p.appt.status === 0"
+                      [class.done]="p.appt.status === 5 || p.appt.status === 6"
+                      [class.compact]="p.height < 44"
+                      [style.top.px]="p.top" [style.height.px]="p.height"
+                      [style.inset-inline-start]="'calc(' + (p.col * 100 / p.cols) + '% + 2px)'"
+                      [style.width]="'calc(' + (100 / p.cols) + '% - 4px)'"
+                      [style.--c]="colorOf(p.appt)"
+                      (click)="selected.set(p.appt)">
+                <span class="ev-title">{{ p.appt.serviceName }}</span>
+                <span class="ev-time">{{ timeRange(p) }}</span>
+                @if (p.height >= 64) { <span class="ev-sub">{{ subtitle(p.appt) }}</span> }
+              </button>
+            }
+            @if (isToday(d) && nowTop() >= 0 && nowTop() <= gridHeight()) {
+              <div class="now" [style.top.px]="nowTop()" aria-hidden="true"></div>
+            }
+          </div>
+        }
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Appointment details -->
+@if (selected(); as a) {
+  <div class="modal-backdrop" (click)="selected.set(null)">
+    <div class="modal" role="dialog" aria-modal="true" aria-labelledby="appt-title" (click)="$event.stopPropagation()">
+      <div class="modal-bar" [style.background]="colorOf(a)"></div>
+      <button type="button" class="icon-btn close" (click)="selected.set(null)" aria-label="إغلاق">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" /></svg>
+      </button>
+      <h2 id="appt-title">{{ a.serviceName }}</h2>
+      <span class="status s-{{ a.status }}">{{ statusLabel(a.status) }}</span>
+      <dl>
+        <dt>التاريخ</dt><dd>{{ apptDate(a) }}</dd>
+        <dt>الوقت</dt><dd>{{ apptTimeRange(a) }}</dd>
+        <dt>الطفل</dt><dd>{{ a.childName }}</dd>
+        <dt>الأخصائي</dt><dd>{{ a.specialistName }}</dd>
+      </dl>
+      <div class="modal-actions">
+        @if (isSpecialist() && canComplete(a)) {
+          <button type="button" class="btn-secondary" [disabled]="completing()" (click)="complete(a)">
+            {{ completing() ? 'جارٍ الحفظ…' : 'تسجيل الجلسة كمكتملة' }}
+          </button>
+        }
+        @if (a.status === 5) {
+          <a class="btn-primary" routerLink="/app/progress" [queryParams]="isSpecialist() ? { child: a.childId, appointment: a.id } : { child: a.childId }">
+            {{ isSpecialist() ? 'تقرير الجلسة' : 'التقييمات والتقارير' }}
+          </a>
+        }
+        @if (canCancel(a)) {
+          <button type="button" class="btn-danger" [disabled]="cancelling()" (click)="cancel(a)">
+            {{ cancelling() ? 'جارٍ الإلغاء…' : 'إلغاء الموعد' }}
+          </button>
+        }
+      </div>
+    </div>
+  </div>
+}

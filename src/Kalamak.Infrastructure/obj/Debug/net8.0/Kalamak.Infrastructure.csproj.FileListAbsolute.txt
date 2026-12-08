@@ -1,0 +1,66 @@
+D:\test projects\tomas\src\Kalamak.Infrastructure\bin\Debug\net8.0\Kalamak.Infrastructure.deps.json
+D:\test projects\tomas\src\Kalamak.Infrastructure\bin\Debug\net8.0\Kalamak.Infrastructure.dll
+D:\test projects\tomas\src\Kalamak.Infrastructure\bin\Debug\net8.0\Kalamak.Infrastructure.pdb
+D:\test projects\tomas\src\Kalamak.Infrastructure\bin\Debug\net8.0\Kalamak.Application.dll
+D:\test projects\tomas\src\Kalamak.Infrastructure\bin\Debug\net8.0\Kalamak.Contracts.dll
+D:\test projects\tomas\src\Kalamak.Infrastructure\bin\Debug\net8.0\Kalamak.Domain.dll
+D:\test projects\tomas\src\Kalamak.Infrastructure\bin\Debug\net8.0\Kalamak.Domain.pdb
+D:\test projects\tomas\src\Kalamak.Infrastructure\bin\Debug\net8.0\Kalamak.Application.pdb
+D:\test projects\tomas\src\Kalamak.Infrastructure\bin\Debug\net8.0\Kalamak.Contracts.pdb
+D:\test projects\tomas\src\Kalamak.Infrastructure\obj\Debug\net8.0\Kalamak.Infrastructure.csproj.AssemblyReference.cache
+D:\test projects\tomas\src\Kalamak.Infrastructure\obj\Debug\net8.0\Kalamak.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+D:\test projects\tomas\src\Kalamak.Infrastructure\obj\Debug\net8.0\Kalamak.Infrastructure.AssemblyInfoInputs.cache
+D:\test projects\tomas\src\Kalamak.Infrastructure\obj\Debug\net8.0\Kalamak.Infrastructure.AssemblyInfo.cs
+D:\test projects\tomas\src\Kalamak.Infrastructure\obj\Debug\net8.0\Kalamak.Infrastructure.csproj.CoreCompileInputs.cache
+D:\test projects\tomas\src\Kalamak.Infrastructure\obj\Debug\net8.0\Kalamak..EB5CB8CA.Up2Date
+D:\test projects\tomas\src\Kalamak.Infrastructure\obj\Debug\net8.0\Kalamak.Infrastructure.dll
+D:\test projects\tomas\src\Kalamak.Infrastructure\obj\Debug\net8.0\refint\Kalamak.Infrastructure.dll
+D:\test projects\tomas\src\Kalamak.Infrastructure\obj\Debug\net8.0\Kalamak.Infrastructure.pdb
+D:\test projects\tomas\src\Kalamak.Infrastructure\obj\Debug\net8.0\ref\Kalamak.Infrastructure.dll
+D:\test projects\tomas\src\Kalamak.Infrastructure\bin\Debug\net8.0\Kalamak.Infrastructure.runtimeconfig.json
+D:\test projects\tomas\src\Kalamak.Infrastructure\obj\Debug\net8.0\Kalamak.Infrastructure.genruntimeconfig.cache
+D:\temp\KalamakBuild\bin\Debug\net8.0\Kalamak.Infrastructure.deps.json
+D:\temp\KalamakBuild\bin\Debug\net8.0\Kalamak.Infrastructure.runtimeconfig.json
+D:\temp\KalamakBuild\bin\Debug\net8.0\Kalamak.Infrastructure.dll
+D:\temp\KalamakBuild\bin\Debug\net8.0\Kalamak.Infrastructure.pdb
+D:\temp\KalamakBuild2\bin\Debug\net8.0\Kalamak.Infrastructure.deps.json
+D:\temp\KalamakBuild2\bin\Debug\net8.0\Kalamak.Infrastructure.runtimeconfig.json
+D:\temp\KalamakBuild2\bin\Debug\net8.0\Kalamak.Infrastructure.dll
+D:\temp\KalamakBuild2\bin\Debug\net8.0\Kalamak.Infrastructure.pdb
+D:\temp\KalamakEfBuild\bin\Debug\net8.0\Kalamak.Infrastructure.deps.json
+D:\temp\KalamakEfBuild\bin\Debug\net8.0\Kalamak.Infrastructure.runtimeconfig.json
+D:\temp\KalamakEfBuild\bin\Debug\net8.0\Kalamak.Infrastructure.dll
+D:\temp\KalamakEfBuild\bin\Debug\net8.0\Kalamak.Infrastructure.pdb
+D:\temp\KalamakSingleCenter\bin\Debug\net8.0\Kalamak.Infrastructure.deps.json
+D:\temp\KalamakSingleCenter\bin\Debug\net8.0\Kalamak.Infrastructure.runtimeconfig.json
+D:\temp\KalamakSingleCenter\bin\Debug\net8.0\Kalamak.Infrastructure.dll
+D:\temp\KalamakSingleCenter\bin\Debug\net8.0\Kalamak.Infrastructure.pdb
+D:\temp\KalamakFinal\bin\Debug\net8.0\Kalamak.Infrastructure.deps.json
+D:\temp\KalamakFinal\bin\Debug\net8.0\Kalamak.Infrastructure.runtimeconfig.json
+D:\temp\KalamakFinal\bin\Debug\net8.0\Kalamak.Infrastructure.dll
+D:\temp\KalamakFinal\bin\Debug\net8.0\Kalamak.Infrastructure.pdb
+D:\temp\KalamakFinal2\bin\Debug\net8.0\Kalamak.Infrastructure.deps.json
+D:\temp\KalamakFinal2\bin\Debug\net8.0\Kalamak.Infrastructure.runtimeconfig.json
+D:\temp\KalamakFinal2\bin\Debug\net8.0\Kalamak.Infrastructure.dll
+D:\temp\KalamakFinal2\bin\Debug\net8.0\Kalamak.Infrastructure.pdb
+D:\test projects\tomas\tomas\src\Kalamak.Infrastructure\bin\Debug\net8.0\Kalamak.Infrastructure.deps.json
+D:\test projects\tomas\tomas\src\Kalamak.Infrastructure\bin\Debug\net8.0\Kalamak.Infrastructure.runtimeconfig.json
+D:\test projects\tomas\tomas\src\Kalamak.Infrastructure\bin\Debug\net8.0\Kalamak.Infrastructure.dll
+D:\test projects\tomas\tomas\src\Kalamak.Infrastructure\bin\Debug\net8.0\Kalamak.Infrastructure.pdb
+D:\test projects\tomas\tomas\src\Kalamak.Infrastructure\bin\Debug\net8.0\Kalamak.Application.dll
+D:\test projects\tomas\tomas\src\Kalamak.Infrastructure\bin\Debug\net8.0\Kalamak.Contracts.dll
+D:\test projects\tomas\tomas\src\Kalamak.Infrastructure\bin\Debug\net8.0\Kalamak.Domain.dll
+D:\test projects\tomas\tomas\src\Kalamak.Infrastructure\bin\Debug\net8.0\Kalamak.Domain.pdb
+D:\test projects\tomas\tomas\src\Kalamak.Infrastructure\bin\Debug\net8.0\Kalamak.Application.pdb
+D:\test projects\tomas\tomas\src\Kalamak.Infrastructure\bin\Debug\net8.0\Kalamak.Contracts.pdb
+D:\test projects\tomas\tomas\src\Kalamak.Infrastructure\obj\Debug\net8.0\Kalamak.Infrastructure.csproj.AssemblyReference.cache
+D:\test projects\tomas\tomas\src\Kalamak.Infrastructure\obj\Debug\net8.0\Kalamak.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+D:\test projects\tomas\tomas\src\Kalamak.Infrastructure\obj\Debug\net8.0\Kalamak.Infrastructure.AssemblyInfoInputs.cache
+D:\test projects\tomas\tomas\src\Kalamak.Infrastructure\obj\Debug\net8.0\Kalamak.Infrastructure.AssemblyInfo.cs
+D:\test projects\tomas\tomas\src\Kalamak.Infrastructure\obj\Debug\net8.0\Kalamak.Infrastructure.csproj.CoreCompileInputs.cache
+D:\test projects\tomas\tomas\src\Kalamak.Infrastructure\obj\Debug\net8.0\Kalamak..EB5CB8CA.Up2Date
+D:\test projects\tomas\tomas\src\Kalamak.Infrastructure\obj\Debug\net8.0\Kalamak.Infrastructure.dll
+D:\test projects\tomas\tomas\src\Kalamak.Infrastructure\obj\Debug\net8.0\refint\Kalamak.Infrastructure.dll
+D:\test projects\tomas\tomas\src\Kalamak.Infrastructure\obj\Debug\net8.0\Kalamak.Infrastructure.pdb
+D:\test projects\tomas\tomas\src\Kalamak.Infrastructure\obj\Debug\net8.0\Kalamak.Infrastructure.genruntimeconfig.cache
+D:\test projects\tomas\tomas\src\Kalamak.Infrastructure\obj\Debug\net8.0\ref\Kalamak.Infrastructure.dll
