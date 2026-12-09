@@ -64,3 +64,4 @@ D:\test projects\tomas\tomas\src\Kalamak.Infrastructure\obj\Debug\net8.0\refint\
 D:\test projects\tomas\tomas\src\Kalamak.Infrastructure\obj\Debug\net8.0\Kalamak.Infrastructure.pdb
 D:\test projects\tomas\tomas\src\Kalamak.Infrastructure\obj\Debug\net8.0\Kalamak.Infrastructure.genruntimeconfig.cache
 D:\test projects\tomas\tomas\src\Kalamak.Infrastructure\obj\Debug\net8.0\ref\Kalamak.Infrastructure.dll
+D:\test projects\tomas\tomas\src\Kalamak.Infrastructure\obj\Debug\net8.0\Kalamak.Infrastructure.sourcelink.json

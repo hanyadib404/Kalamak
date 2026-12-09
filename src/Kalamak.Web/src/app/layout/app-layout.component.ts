@@ -15,7 +15,7 @@ interface NavLink {
 }
 
 /* Each link lists the roles whose API calls back the page behind it:
- * - /appointments/my only returns data for parents and specialists;
+ * - /appointments/my returns a parent's or specialist's own appointments, and the whole center's for center staff;
  * - /children (list) is ParentOnly;
  * - notifications and change-password are open to any signed-in user. */
 const LINKS: NavLink[] = [
@@ -24,7 +24,7 @@ const LINKS: NavLink[] = [
   { path: '/app/feed', label: 'الرئيسية', roles: 'everyone' },
   { path: '/centers', label: 'مركزنا وأخصائيونا', roles: 'guest' },
   { path: '/app/children', label: 'أطفالي', roles: ['Parent'] },
-  { path: '/app/appointments', label: 'المواعيد', roles: ['Parent', 'Specialist'] },
+  { path: '/app/appointments', label: 'المواعيد', roles: ['Parent', 'Specialist', 'CenterAdmin'] },
   { path: '/app/progress', label: 'التقييمات والتقارير', roles: ['Parent', 'Specialist'] },
   { path: '/app/notifications', label: 'الإشعارات', roles: 'all' },
   { path: '/app/security', label: 'تغيير كلمة المرور', roles: 'all' }

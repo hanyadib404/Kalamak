@@ -461,3 +461,4 @@ D:\temp\KalamakBuild\API\Kalamak.API.runtimeconfig.json
 D:\temp\KalamakBuild\API\Kalamak.API.dll
 D:\temp\KalamakBuild\API\Kalamak.API.pdb
 D:\test projects\tomas\tomas\src\Kalamak.API\bin\Debug\net8.0\Kalamak.API.staticwebassets.runtime.json
+D:\test projects\tomas\tomas\src\Kalamak.API\obj\Debug\net8.0\Kalamak.API.sourcelink.json

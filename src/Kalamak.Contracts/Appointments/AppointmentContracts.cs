@@ -44,7 +44,9 @@ public sealed record CancelAppointmentRequest(string? Reason);
 public sealed record RescheduleAppointmentRequest(
     Guid? RoomId,
     DateTimeOffset StartAtUtc,
-    string? Reason);
+    string? Reason,
+    /// <summary>Center staff only: move the appointment to another specialist.</summary>
+    Guid? SpecialistId = null);
 
 public sealed record ConfirmAppointmentRequest(string? Notes);
 
@@ -66,4 +68,6 @@ public sealed record MyAppointmentResponse(
     string ServiceName,
     DateTimeOffset StartAtUtc,
     DateTimeOffset EndAtUtc,
-    AppointmentStatus Status);
+    AppointmentStatus Status,
+    /// <summary>Filled for center staff, who see every family's appointments.</summary>
+    string? ParentName = null);

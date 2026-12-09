@@ -50,3 +50,4 @@ D:\test projects\tomas\tomas\src\Kalamak.Application\obj\Debug\net8.0\Kalamak.Ap
 D:\test projects\tomas\tomas\src\Kalamak.Application\obj\Debug\net8.0\refint\Kalamak.Application.dll
 D:\test projects\tomas\tomas\src\Kalamak.Application\obj\Debug\net8.0\Kalamak.Application.pdb
 D:\test projects\tomas\tomas\src\Kalamak.Application\obj\Debug\net8.0\ref\Kalamak.Application.dll
+D:\test projects\tomas\tomas\src\Kalamak.Application\obj\Debug\net8.0\Kalamak.Application.sourcelink.json

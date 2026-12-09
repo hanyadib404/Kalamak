@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Kalamak.API")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+a5e0bc0b328676800ffb8a550d40b07d44e6f381")]
 [assembly: System.Reflection.AssemblyProductAttribute("Kalamak.API")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Kalamak.API")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

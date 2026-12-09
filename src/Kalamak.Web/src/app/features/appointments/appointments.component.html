@@ -15,6 +15,19 @@
     </div>
 
     <div class="tb-group">
+      @if (isStaff()) {
+        <button type="button" class="btn-primary new-btn" (click)="openBooking()">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14" /></svg>
+          موعد جديد
+        </button>
+        <label class="filter">
+          <span class="sr-only">الأخصائي</span>
+          <select [ngModel]="specialistFilter()" (ngModelChange)="specialistFilter.set($event)" aria-label="عرض مواعيد أخصائي">
+            <option value="">كل الأخصائيين</option>
+            @for (s of rangeSpecialists(); track s.id) { <option [value]="s.id">{{ s.fullName }}</option> }
+          </select>
+        </label>
+      }
       <div class="segmented" role="group" aria-label="طريقة العرض">
         <button type="button" [class.on]="view() === 'day'" [attr.aria-pressed]="view() === 'day'" (click)="setView('day')">يوم</button>
         <button type="button" [class.on]="view() === 'week'" [attr.aria-pressed]="view() === 'week'" (click)="setView('week')">أسبوع</button>
@@ -106,7 +119,7 @@
                       [style.inset-inline-start]="'calc(' + (p.col * 100 / p.cols) + '% + 2px)'"
                       [style.width]="'calc(' + (100 / p.cols) + '% - 4px)'"
                       [style.--c]="colorOf(p.appt)"
-                      (click)="selected.set(p.appt)">
+                      (click)="open(p.appt)">
                 <span class="ev-title">{{ p.appt.serviceName }}</span>
                 <span class="ev-time">{{ timeRange(p) }}</span>
                 @if (p.height >= 64) { <span class="ev-sub">{{ subtitle(p.appt) }}</span> }
@@ -124,10 +137,10 @@
 
 <!-- Appointment details -->
 @if (selected(); as a) {
-  <div class="modal-backdrop" (click)="selected.set(null)">
+  <div class="modal-backdrop" (click)="closeDetails()">
     <div class="modal" role="dialog" aria-modal="true" aria-labelledby="appt-title" (click)="$event.stopPropagation()">
       <div class="modal-bar" [style.background]="colorOf(a)"></div>
-      <button type="button" class="icon-btn close" (click)="selected.set(null)" aria-label="إغلاق">
+      <button type="button" class="icon-btn close" (click)="closeDetails()" aria-label="إغلاق">
         <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" /></svg>
       </button>
       <h2 id="appt-title">{{ a.serviceName }}</h2>
@@ -136,25 +149,164 @@
         <dt>التاريخ</dt><dd>{{ apptDate(a) }}</dd>
         <dt>الوقت</dt><dd>{{ apptTimeRange(a) }}</dd>
         <dt>الطفل</dt><dd>{{ a.childName }}</dd>
+        @if (a.parentName) { <dt>ولي الأمر</dt><dd>{{ a.parentName }}</dd> }
         <dt>الأخصائي</dt><dd>{{ a.specialistName }}</dd>
       </dl>
+      @if (modalError()) { <p class="modal-error" role="alert">{{ modalError() }}</p> }
+
+      @if (mode() === 'edit') {
+        <!-- Staff: move the appointment to another day/time and/or specialist -->
+        <section class="edit" aria-label="تعديل الموعد">
+          <h3>تعديل الموعد</h3>
+          <div class="edit-row">
+            <label>الأخصائي
+              <select [ngModel]="edit().specialistId" (ngModelChange)="setEdit({ specialistId: $event })">
+                @for (s of specialists(); track s.id) { <option [value]="s.id">{{ s.fullName }}</option> }
+                @if (!specialists().length) { <option [value]="a.specialistId">{{ a.specialistName }}</option> }
+              </select>
+            </label>
+            <label>اليوم
+              <input type="date" [min]="todayIso" [ngModel]="edit().date" (ngModelChange)="setEdit({ date: $event })">
+            </label>
+          </div>
+          <div class="slots-label">الوقت المتاح</div>
+          @if (slotsLoading()) {
+            <p class="hint">جارٍ البحث عن الأوقات المتاحة…</p>
+          } @else if (!slots().length) {
+            <p class="hint">لا توجد أوقات متاحة لهذا الأخصائي في هذا اليوم. جرّب يومًا آخر.</p>
+          } @else {
+            <div class="slots" role="radiogroup" aria-label="الوقت">
+              @for (s of slots(); track s.startAtUtc) {
+                <button type="button" role="radio" class="slot" [class.on]="edit().slot === s.startAtUtc"
+                        [attr.aria-checked]="edit().slot === s.startAtUtc" (click)="setEdit({ slot: s.startAtUtc })">{{ slotLabel(s) }}</button>
+              }
+            </div>
+          }
+          <label>سبب التعديل (اختياري)
+            <input type="text" maxlength="300" [ngModel]="edit().reason" (ngModelChange)="setEdit({ reason: $event, slot: edit().slot })" placeholder="مثال: بناءً على طلب ولي الأمر">
+          </label>
+          <div class="modal-actions">
+            <button type="button" class="btn-outline" [disabled]="saving()" (click)="mode.set('view')">رجوع</button>
+            <button type="button" class="btn-primary" [disabled]="!edit().slot || saving()" (click)="saveEdit(a)">
+              {{ saving() ? 'جارٍ الحفظ…' : 'حفظ التعديل' }}
+            </button>
+          </div>
+        </section>
+      } @else if (mode() === 'cancel') {
+        <section class="edit" aria-label="إلغاء الموعد">
+          <h3>إلغاء الموعد</h3>
+          <p class="hint">سيُلغى الموعد ويُبلَّغ ولي الأمر، ولا يمكن التراجع.</p>
+          <label>سبب الإلغاء (اختياري)
+            <input type="text" maxlength="300" [ngModel]="cancelReason()" (ngModelChange)="cancelReason.set($event)" placeholder="مثال: اعتذار الأخصائي">
+          </label>
+          <div class="modal-actions">
+            <button type="button" class="btn-outline" [disabled]="cancelling()" (click)="mode.set('view')">رجوع</button>
+            <button type="button" class="btn-danger" [disabled]="cancelling()" (click)="cancel(a)">
+              {{ cancelling() ? 'جارٍ الإلغاء…' : 'تأكيد الإلغاء' }}
+            </button>
+          </div>
+        </section>
+      } @else {
       <div class="modal-actions">
-        @if (isSpecialist() && canComplete(a)) {
+        @if (canConfirm(a)) {
+          <button type="button" class="btn-secondary" [disabled]="confirming()" (click)="confirm(a)">
+            {{ confirming() ? 'جارٍ التأكيد…' : 'تأكيد الموعد' }}
+          </button>
+        }
+        @if (canEdit(a)) {
+          <button type="button" class="btn-primary" (click)="startEdit(a)">تعديل الموعد</button>
+        }
+        @if ((isSpecialist() || isStaff()) && canComplete(a)) {
           <button type="button" class="btn-secondary" [disabled]="completing()" (click)="complete(a)">
             {{ completing() ? 'جارٍ الحفظ…' : 'تسجيل الجلسة كمكتملة' }}
           </button>
         }
-        @if (a.status === 5) {
+        @if (a.status === 5 && !isStaff()) {
           <a class="btn-primary" routerLink="/app/progress" [queryParams]="isSpecialist() ? { child: a.childId, appointment: a.id } : { child: a.childId }">
             {{ isSpecialist() ? 'تقرير الجلسة' : 'التقييمات والتقارير' }}
           </a>
         }
         @if (canCancel(a)) {
-          <button type="button" class="btn-danger" [disabled]="cancelling()" (click)="cancel(a)">
+          <button type="button" class="btn-danger" [disabled]="cancelling()" (click)="isStaff() ? startCancel() : cancel(a)">
             {{ cancelling() ? 'جارٍ الإلغاء…' : 'إلغاء الموعد' }}
           </button>
         }
       </div>
+      }
+    </div>
+  </div>
+}
+
+@if (toast()) { <div class="toast" role="status">{{ toast() }}</div> }
+
+<!-- Staff: new appointment -->
+@if (booking(); as b) {
+  <div class="modal-backdrop" (click)="closeBooking()">
+    <div class="modal book" role="dialog" aria-modal="true" aria-labelledby="book-title" (click)="$event.stopPropagation()">
+      <div class="modal-bar" style="background: var(--accent)"></div>
+      <button type="button" class="icon-btn close" (click)="closeBooking()" [disabled]="saving()" aria-label="إغلاق">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" /></svg>
+      </button>
+      <h2 id="book-title">موعد جديد</h2>
+      @if (bookError()) { <p class="modal-error" role="alert">{{ bookError() }}</p> }
+
+      <section class="edit">
+        <div class="edit-row">
+          <label><span>ولي الأمر <b class="req">*</b></span>
+            <select [ngModel]="b.parentId" (ngModelChange)="setBook({ parentId: $event })">
+              <option value="">اختر ولي الأمر</option>
+              @for (p of parents(); track p.userId) { <option [value]="p.userId">{{ p.fullName }}</option> }
+            </select>
+          </label>
+          <label><span>الطفل <b class="req">*</b></span>
+            <select [ngModel]="b.childId" (ngModelChange)="setBook({ childId: $event })" [disabled]="!b.parentId">
+              <option value="">{{ b.parentId && !bookChildren().length ? 'لا يوجد أطفال مسجلون' : 'اختر الطفل' }}</option>
+              @for (c of bookChildren(); track c.id) { <option [value]="c.id">{{ c.fullName }}</option> }
+            </select>
+          </label>
+        </div>
+        <div class="edit-row">
+          <label><span>الأخصائي <b class="req">*</b></span>
+            <select [ngModel]="b.specialistId" (ngModelChange)="setBook({ specialistId: $event })">
+              <option value="">اختر الأخصائي</option>
+              @for (s of specialists(); track s.id) { <option [value]="s.id">{{ s.fullName }}</option> }
+            </select>
+          </label>
+          <label><span>الخدمة <b class="req">*</b></span>
+            <select [ngModel]="b.serviceId" (ngModelChange)="setBook({ serviceId: $event })">
+              <option value="">اختر الخدمة</option>
+              @for (s of services(); track s.id) { <option [value]="s.id">{{ s.nameAr }} · {{ s.durationMinutes }} د</option> }
+            </select>
+          </label>
+        </div>
+        <label><span>اليوم <b class="req">*</b></span>
+          <input type="date" [min]="todayIso" [ngModel]="b.date" (ngModelChange)="setBook({ date: $event })">
+        </label>
+        <div class="slots-label">الوقت المتاح <b class="req">*</b></div>
+        @if (!b.specialistId || !b.serviceId) {
+          <p class="hint">اختر الأخصائي والخدمة لعرض الأوقات المتاحة.</p>
+        } @else if (slotsLoading()) {
+          <p class="hint">جارٍ البحث عن الأوقات المتاحة…</p>
+        } @else if (!slots().length) {
+          <p class="hint">لا توجد أوقات متاحة لهذا الأخصائي في هذا اليوم. جرّب يومًا آخر.</p>
+        } @else {
+          <div class="slots" role="radiogroup" aria-label="الوقت">
+            @for (s of slots(); track s.startAtUtc) {
+              <button type="button" role="radio" class="slot" [class.on]="b.slot === s.startAtUtc"
+                      [attr.aria-checked]="b.slot === s.startAtUtc" (click)="setBook({ slot: s.startAtUtc })">{{ slotLabel(s) }}</button>
+            }
+          </div>
+        }
+        <label>ملاحظات (اختياري)
+          <input type="text" maxlength="500" [ngModel]="b.notes" (ngModelChange)="setBook({ notes: $event })" placeholder="تظهر لولي الأمر والأخصائي">
+        </label>
+        <div class="modal-actions">
+          <button type="button" class="btn-outline" [disabled]="saving()" (click)="closeBooking()">إلغاء</button>
+          <button type="button" class="btn-primary" [disabled]="!bookReady() || saving()" (click)="saveBooking()">
+            {{ saving() ? 'جارٍ الحجز…' : 'حجز الموعد' }}
+          </button>
+        </div>
+      </section>
     </div>
   </div>
 }

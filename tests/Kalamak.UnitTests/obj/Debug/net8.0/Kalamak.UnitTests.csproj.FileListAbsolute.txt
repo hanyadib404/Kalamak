@@ -262,3 +262,4 @@ D:\test projects\tomas\tomas\tests\Kalamak.UnitTests\obj\Debug\net8.0\refint\Kal
 D:\test projects\tomas\tomas\tests\Kalamak.UnitTests\obj\Debug\net8.0\Kalamak.UnitTests.pdb
 D:\test projects\tomas\tomas\tests\Kalamak.UnitTests\obj\Debug\net8.0\Kalamak.UnitTests.genruntimeconfig.cache
 D:\test projects\tomas\tomas\tests\Kalamak.UnitTests\obj\Debug\net8.0\ref\Kalamak.UnitTests.dll
+D:\test projects\tomas\tomas\tests\Kalamak.UnitTests\obj\Debug\net8.0\Kalamak.UnitTests.sourcelink.json

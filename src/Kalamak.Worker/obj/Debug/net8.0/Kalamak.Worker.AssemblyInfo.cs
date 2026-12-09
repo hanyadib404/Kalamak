@@ -15,7 +15,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Kalamak.Worker")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+a5e0bc0b328676800ffb8a550d40b07d44e6f381")]
 [assembly: System.Reflection.AssemblyProductAttribute("Kalamak.Worker")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Kalamak.Worker")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

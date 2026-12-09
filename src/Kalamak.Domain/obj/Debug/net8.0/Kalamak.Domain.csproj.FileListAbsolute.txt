@@ -42,4 +42,5 @@ D:\test projects\tomas\tomas\src\Kalamak.Domain\obj\Debug\net8.0\refint\Kalamak.
 D:\test projects\tomas\tomas\src\Kalamak.Domain\obj\Debug\net8.0\Kalamak.Domain.pdb
 D:\test projects\tomas\tomas\src\Kalamak.Domain\obj\Debug\net8.0\ref\Kalamak.Domain.dll
 \\.\nul\Kalamak.Domain.dll
+D:\test projects\tomas\tomas\src\Kalamak.Domain\obj\Debug\net8.0\Kalamak.Domain.sourcelink.json
 D:\test projects\tomas\tomas\src\Kalamak.Domain\obj\Debug\net8.0\Kalamak..6D27DC1F.Up2Date

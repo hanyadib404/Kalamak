@@ -46,3 +46,4 @@ D:\test projects\tomas\tomas\src\Kalamak.Contracts\obj\Debug\net8.0\Kalamak.Cont
 D:\test projects\tomas\tomas\src\Kalamak.Contracts\obj\Debug\net8.0\refint\Kalamak.Contracts.dll
 D:\test projects\tomas\tomas\src\Kalamak.Contracts\obj\Debug\net8.0\Kalamak.Contracts.pdb
 D:\test projects\tomas\tomas\src\Kalamak.Contracts\obj\Debug\net8.0\ref\Kalamak.Contracts.dll
+D:\test projects\tomas\tomas\src\Kalamak.Contracts\obj\Debug\net8.0\Kalamak.Contracts.sourcelink.json

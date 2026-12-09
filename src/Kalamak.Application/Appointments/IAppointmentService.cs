@@ -17,6 +17,10 @@ public interface IAppointmentService
         Guid userId, bool includeSpecialistAppointments, int page, int pageSize,
         DateTimeOffset? from = null, DateTimeOffset? to = null,
         CancellationToken cancellationToken = default);
+    /// <summary>All of the center's appointments, for center staff (single-center deployment).</summary>
+    Task<PagedAppointmentsResponse> GetCenterAppointmentsAsync(
+        int page, int pageSize, DateTimeOffset? from = null, DateTimeOffset? to = null,
+        CancellationToken cancellationToken = default);
     Task<AppointmentResponse?> CancelAsync(
         Guid appointmentId, Guid userId, bool isCenterStaff, CancelAppointmentRequest request,
         CancellationToken cancellationToken = default);

@@ -292,7 +292,43 @@ public sealed class AppointmentService : IAppointmentService
                 appointment.Service.NameAr,
                 appointment.StartAtUtc,
                 appointment.EndAtUtc,
-                appointment.Status))
+                appointment.Status,
+                null))
+            .ToListAsync(cancellationToken);
+        return new PagedAppointmentsResponse(items, page, pageSize, total);
+    }
+
+    public async Task<PagedAppointmentsResponse> GetCenterAppointmentsAsync(
+        int page,
+        int pageSize,
+        DateTimeOffset? from = null,
+        DateTimeOffset? to = null,
+        CancellationToken cancellationToken = default)
+    {
+        page = Math.Max(1, page);
+        pageSize = Math.Clamp(pageSize, 1, 500);
+        var query = _db.Appointments.AsNoTracking();
+        if (from.HasValue) query = query.Where(x => x.EndAtUtc > from.Value);
+        if (to.HasValue) query = query.Where(x => x.StartAtUtc < to.Value);
+        var total = await query.CountAsync(cancellationToken);
+        var ordered = from.HasValue || to.HasValue
+            ? query.OrderBy(x => x.StartAtUtc)
+            : query.OrderByDescending(x => x.StartAtUtc);
+        var items = await ordered
+            .Skip((page - 1) * pageSize)
+            .Take(pageSize)
+            .Select(appointment => new MyAppointmentResponse(
+                appointment.Id,
+                appointment.ChildId,
+                appointment.Child.FullName,
+                appointment.SpecialistId,
+                appointment.Specialist.FullName,
+                appointment.ServiceId,
+                appointment.Service.NameAr,
+                appointment.StartAtUtc,
+                appointment.EndAtUtc,
+                appointment.Status,
+                _db.Users.Where(u => u.Id == appointment.ParentId).Select(u => u.FullName).FirstOrDefault()))
             .ToListAsync(cancellationToken);
         return new PagedAppointmentsResponse(items, page, pageSize, total);
     }
@@ -354,18 +390,27 @@ public sealed class AppointmentService : IAppointmentService
             var service = await _db.Services.AsNoTracking()
                 .FirstOrDefaultAsync(x => x.Id == appointment.ServiceId, cancellationToken)
                 ?? throw new KeyNotFoundException("SERVICE_NOT_FOUND");
+            // Only center staff may hand the appointment to another specialist of the same center.
+            var specialistId = isCenterStaff && request.SpecialistId.HasValue
+                ? request.SpecialistId.Value
+                : appointment.SpecialistId;
             var specialist = await _db.Specialists.AsNoTracking()
-                .FirstOrDefaultAsync(x => x.Id == appointment.SpecialistId, cancellationToken)
+                .FirstOrDefaultAsync(x => x.Id == specialistId, cancellationToken)
                 ?? throw new KeyNotFoundException("SPECIALIST_NOT_FOUND");
+            if (specialistId != appointment.SpecialistId &&
+                (!specialist.IsActive || specialist.CenterId != appointment.CenterId))
+                throw new KeyNotFoundException("SPECIALIST_NOT_FOUND");
 
             var startUtc = request.StartAtUtc.ToUniversalTime();
+            if (startUtc <= DateTimeOffset.UtcNow)
+                throw new InvalidOperationException("APPOINTMENT_IN_PAST");
             var endUtc = startUtc.AddMinutes(service.DurationMinutes);
             await ValidateWorkingTimeAsync(
-                appointment.SpecialistId, startUtc, endUtc, specialist, cancellationToken);
+                specialistId, startUtc, endUtc, specialist, cancellationToken);
 
             var conflict = await _db.Appointments.AnyAsync(x =>
                 x.Id != appointment.Id &&
-                x.SpecialistId == appointment.SpecialistId &&
+                x.SpecialistId == specialistId &&
                 x.Status != AppointmentStatus.CancelledByParent &&
                 x.Status != AppointmentStatus.CancelledByCenter &&
                 x.Status != AppointmentStatus.NoShow &&
@@ -377,6 +422,7 @@ public sealed class AppointmentService : IAppointmentService
 
             var from = appointment.Status;
             appointment.RoomId = request.RoomId ?? appointment.RoomId;
+            appointment.SpecialistId = specialistId;
             appointment.StartAtUtc = startUtc;
             appointment.EndAtUtc = endUtc;
             appointment.Status = AppointmentStatus.Rescheduled;

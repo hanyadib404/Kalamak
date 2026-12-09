@@ -214,3 +214,4 @@ D:\test projects\tomas\tomas\tests\Kalamak.ArchitectureTests\obj\Debug\net8.0\re
 D:\test projects\tomas\tomas\tests\Kalamak.ArchitectureTests\obj\Debug\net8.0\Kalamak.ArchitectureTests.pdb
 D:\test projects\tomas\tomas\tests\Kalamak.ArchitectureTests\obj\Debug\net8.0\Kalamak.ArchitectureTests.genruntimeconfig.cache
 D:\test projects\tomas\tomas\tests\Kalamak.ArchitectureTests\obj\Debug\net8.0\ref\Kalamak.ArchitectureTests.dll
+D:\test projects\tomas\tomas\tests\Kalamak.ArchitectureTests\obj\Debug\net8.0\Kalamak.ArchitectureTests.sourcelink.json

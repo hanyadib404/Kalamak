@@ -348,3 +348,4 @@ D:\test projects\tomas\tomas\tests\Kalamak.IntegrationTests\obj\Debug\net8.0\ref
 D:\test projects\tomas\tomas\tests\Kalamak.IntegrationTests\obj\Debug\net8.0\Kalamak.IntegrationTests.pdb
 D:\test projects\tomas\tomas\tests\Kalamak.IntegrationTests\obj\Debug\net8.0\Kalamak.IntegrationTests.genruntimeconfig.cache
 D:\test projects\tomas\tomas\tests\Kalamak.IntegrationTests\obj\Debug\net8.0\ref\Kalamak.IntegrationTests.dll
+D:\test projects\tomas\tomas\tests\Kalamak.IntegrationTests\obj\Debug\net8.0\Kalamak.IntegrationTests.sourcelink.json

@@ -539,6 +539,40 @@ public class UnitTest1
         Assert.True(Assert.Single(parentAssignments).IsCompleted);
     }
 
+    [Fact]
+    public async Task Center_calendar_lists_every_family_in_window_with_parent_names()
+    {
+        await using var db = CreateDb();
+        var specialist = new Specialist { UserId = Guid.NewGuid(), CenterId = Guid.NewGuid(), FullName = "د. مريم", IsActive = true };
+        var serviceEntity = new Service { CenterId = specialist.CenterId, NameAr = "جلسة تخاطب", NameEn = "Speech" };
+        var parentA = new ApplicationUser { Id = Guid.NewGuid(), UserName = "a@x.test", FullName = "منى أحمد" };
+        var parentB = new ApplicationUser { Id = Guid.NewGuid(), UserName = "b@x.test", FullName = "سامح فؤاد" };
+        var childA = new Kalamak.Domain.Children.Child { PrimaryGuardianId = parentA.Id, FullName = "يوسف" };
+        var childB = new Kalamak.Domain.Children.Child { PrimaryGuardianId = parentB.Id, FullName = "سارة" };
+        db.Users.AddRange(parentA, parentB);
+        db.Specialists.Add(specialist);
+        db.Services.Add(serviceEntity);
+        db.Children.AddRange(childA, childB);
+        var monday = new DateTimeOffset(2027, 1, 4, 9, 0, 0, TimeSpan.Zero);
+        Appointment Make(ApplicationUser p, Kalamak.Domain.Children.Child c, DateTimeOffset start) => new()
+        {
+            ParentId = p.Id, ChildId = c.Id, CenterId = specialist.CenterId, SpecialistId = specialist.Id,
+            ServiceId = serviceEntity.Id, StartAtUtc = start, EndAtUtc = start.AddHours(1), Status = AppointmentStatus.Confirmed
+        };
+        db.Appointments.AddRange(
+            Make(parentA, childA, monday),
+            Make(parentB, childB, monday.AddDays(1)),
+            Make(parentB, childB, monday.AddDays(10)));   // outside the week
+        await db.SaveChangesAsync();
+
+        var result = await new AppointmentService(db).GetCenterAppointmentsAsync(
+            1, 100, monday.AddDays(-1), monday.AddDays(6));
+
+        Assert.Equal(2, result.TotalCount);
+        Assert.Equal(new[] { "منى أحمد", "سامح فؤاد" }, result.Items.Select(x => x.ParentName));
+        Assert.Equal(new[] { "يوسف", "سارة" }, result.Items.Select(x => x.ChildName));
+    }
+
     private static KalamakDbContext CreateDb()
     {
         var options = new DbContextOptionsBuilder<KalamakDbContext>()

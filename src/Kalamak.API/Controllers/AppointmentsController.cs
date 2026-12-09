@@ -37,6 +37,9 @@ public sealed class AppointmentsController : ControllerBase
         var userId = GetUserId();
         if (!userId.HasValue) return Unauthorized();
         if (from.HasValue && to.HasValue && to <= from) return BadRequest("'to' must be after 'from'.");
+        // Center staff manage the whole (single) center, so their calendar holds every appointment.
+        if (User.IsInRole("CenterAdmin") || User.IsInRole("Receptionist"))
+            return Ok(await _appointments.GetCenterAppointmentsAsync(page, pageSize, from, to, cancellationToken));
         var appointments = await _appointments.GetMyAppointmentsAsync(
             userId.Value, User.IsInRole("Specialist"), page, pageSize, from, to, cancellationToken);
         return Ok(appointments);
@@ -100,6 +103,10 @@ public sealed class AppointmentsController : ControllerBase
             var appointment = await _appointments.RescheduleAsync(
                 id, userId.Value, isCenterStaff, request, cancellationToken);
             return appointment is null ? NotFound() : Ok(appointment);
+        }
+        catch (KeyNotFoundException exception)
+        {
+            return NotFound(new { code = exception.Message });
         }
         catch (UnauthorizedAccessException)
         {

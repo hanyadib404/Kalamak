@@ -1,0 +1,26 @@
+﻿# Visual Studio
+.vs/
+*.suo
+*.user
+
+# .NET
+**/bin/
+**/obj/
+
+# Angular
+node_modules/
+dist/
+.angular/
+coverage/
+
+# Logs
+*.log
+
+# Environment
+.env
+.env.*
+!.env.example
+
+# Windows
+Thumbs.db
+.DS_Store
